@@ -1,0 +1,142 @@
+nav:Home	Trang chủ
+nav:Tweaks	Tinh chỉnh
+nav:Flags	Flag
+nav:Games	Game
+nav:Settings	Cài đặt
+nav:System	Hệ thống
+Tweaks	Tinh chỉnh
+Settings	Cài đặt
+Games	Trò chơi
+Game Presets	Cài đặt sẵn cho game
+System tools	Công cụ hệ thống
+Presets	Cài đặt sẵn
+Profiles	Hồ sơ
+Tools	Công cụ
+Apply and launch	Áp dụng và khởi chạy
+Roblox tweaks, applied through Shizuku.	Tinh chỉnh Roblox, áp dụng qua Shizuku.
+Launch Roblox	Mở Roblox
+Restart Roblox	Khởi động lại Roblox
+Tweaks selected	Tinh chỉnh đã chọn
+Roblox was updated	Roblox đã được cập nhật
+Output appears here.	Kết quả hiển thị ở đây.
+Shizuku isn't running	Shizuku chưa chạy
+Don't show again	Không hiện lại
+Got it	Đã hiểu
+Open Shizuku	Mở Shizuku
+Grant access	Cấp quyền truy cập
+Developer options	Tùy chọn nhà phát triển
+Show guide on home	Hiện hướng dẫn ở trang chủ
+Set up Shizuku	Thiết lập Shizuku
+Close	Đóng
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	FastStrap cần Shizuku để áp dụng flag. Thiết lập mất khoảng một phút và chỉ hoạt động khi có Wi-Fi.
+Install Shizuku (Google Play or GitHub) and open it.	Cài Shizuku (Google Play hoặc GitHub) rồi mở nó.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	Trong Shizuku, mục "Bắt đầu qua gỡ lỗi không dây", nhấn Ghép nối.
+Tap Developer options (button below, or open it in Settings).	Nhấn Tùy chọn nhà phát triển (nút bên dưới, hoặc mở trong Cài đặt).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	Bật gỡ lỗi không dây bằng công tắc bên phải. Đừng chỉ nhấn vào chữ.
+Now tap the left side of the Wireless debugging text to open its page.	Giờ nhấn vào phần bên trái chữ Gỡ lỗi không dây để mở trang của nó.
+Tap "Pair device with pairing code". A six-digit code appears.	Nhấn "Ghép nối thiết bị bằng mã ghép nối". Một mã sáu chữ số sẽ hiện ra.
+Pull down the notification from Shizuku and type the six-digit code into it.	Kéo thông báo của Shizuku xuống và nhập mã sáu chữ số.
+Open Shizuku again and tap Start. It should say Shizuku is running.	Mở lại Shizuku và nhấn Bắt đầu. Nó sẽ báo Shizuku đang chạy.
+Come back here and tap the pill at the top that says Grant access.	Quay lại đây và nhấn nút ở trên cùng ghi Cấp quyền truy cập.
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	Shizuku dừng khi bạn khởi động lại điện thoại, nên hãy bật lại sau mỗi lần khởi động (chỉ bước 8 và 9, không cần ghép nối lại).
+Turn on what you want, then Apply.	Bật những gì bạn muốn rồi nhấn Áp dụng.
+Your own flags, import and export.	Flag của bạn, nhập và xuất.
+Tap a game to apply its recommended setup.	Nhấn vào một game để áp dụng thiết lập đề xuất.
+Save current setup	Lưu thiết lập hiện tại
+Import profile code	Nhập mã hồ sơ
+Add custom FFlag	Thêm FFlag tùy chỉnh
+Browse flag library	Duyệt thư viện flag
+View flags	Xem flag
+Export JSON	Xuất JSON
+Import JSON	Nhập JSON
+Share my flags	Chia sẻ flag của tôi
+Remove all	Xóa tất cả
+Load	Tải
+Delete	Xóa
+Save mine	Lưu của tôi
+Flag history	Lịch sử flag
+Undo last apply	Hoàn tác lần áp dụng cuối
+Flag tests	Thử nghiệm flag
+Flag packs	Gói flag
+No tests yet.	Chưa có thử nghiệm nào.
+No saved profiles yet.	Chưa có hồ sơ nào được lưu.
+FPS target	Mục tiêu FPS
+Dark mode	Chế độ tối
+Theme color	Màu chủ đề
+Using:	Đang dùng:
+Auto	Tự động
+Vertical	Dọc
+Horizontal	Ngang
+Comfortable	Thoải mái
+Compact	Gọn
+Spacing	Khoảng cách
+Screen layout	Bố cục màn hình
+Permissions	Quyền
+Roblox version	Phiên bản Roblox
+Look, Roblox version mode and tools.	Giao diện, chế độ phiên bản Roblox và công cụ.
+Confirm before Apply	Xác nhận trước khi áp dụng
+Shows what will change first.	Hiện trước những gì sẽ thay đổi.
+Clear Roblox cache on Apply	Xóa bộ nhớ đệm Roblox khi áp dụng
+Frees space every time you apply.	Giải phóng dung lượng mỗi lần áp dụng.
+Check for updates on start	Kiểm tra cập nhật khi mở
+Looks for a new release on GitHub every time you open the app.	Tìm bản phát hành mới trên GitHub mỗi khi bạn mở ứng dụng.
+No Shizuku mode	Chế độ không Shizuku
+Command log	Nhật ký lệnh
+Graphics quality	Chất lượng đồ họa
+Performance and battery tools that run around every Roblox launch.	Công cụ hiệu năng và pin chạy mỗi lần khởi chạy Roblox.
+Quick presets (they only set the switches below)	Cài đặt sẵn nhanh (chỉ đặt các công tắc bên dưới)
+Max performance	Hiệu năng tối đa
+Save battery	Tiết kiệm pin
+All off	Tắt tất cả
+Performance	Hiệu năng
+Battery	Pin
+Floating button	Nút nổi
+Heat guard	Bảo vệ nhiệt
+Kill list	Danh sách dừng
+Network focus	Ưu tiên mạng
+Longer screen timeout	Tắt màn hình chậm hơn
+Fixed brightness	Độ sáng cố định
+Wi-Fi low latency	Wi-Fi độ trễ thấp
+Fixed performance mode	Chế độ hiệu năng cố định
+Do Not Disturb	Không làm phiền
+Turn off touch vibration	Tắt rung khi chạm
+Battery saver while playing	Tiết kiệm pin khi chơi
+Live stats in the floating button	Số liệu trực tiếp trong nút nổi
+Restore system settings now	Khôi phục cài đặt hệ thống ngay
+Heat limit:	Ngưỡng nhiệt:
+When hot:	Khi nóng:
+Private DNS:	DNS riêng:
+Game mode:	Chế độ game:
+Refresh rate:	Tốc độ làm mới:
+Screen brightness:	Độ sáng màn hình:
+Battery saver at:	Tiết kiệm pin ở mức:
+Yes	Có
+Cancel	Hủy
+Save	Lưu
+Copy	Sao chép
+OK	OK
+Back	Quay lại
+Rename	Đổi tên
+Import	Nhập
+Clear	Xóa
+Later	Để sau
+Stop	Dừng
+Copied	Đã sao chép
+Copied to clipboard	Đã sao chép vào bộ nhớ tạm
+Skip this version	Bỏ qua phiên bản này
+Update available:	Có bản cập nhật:
+Couldn't open the link.	Không mở được liên kết.
+Roblox isn't installed.	Roblox chưa được cài.
+Shizuku isn't installed.	Shizuku chưa được cài.
+Discord	Discord
+Join Discord	Tham gia Discord
+Join our Discord server	Tham gia máy chủ Discord của chúng tôi
+Get help, share setups and hear about updates.	Nhận trợ giúp, chia sẻ thiết lập và biết về các bản cập nhật.
+Language	Ngôn ngữ
+Language:	Ngôn ngữ:
+Auto (device language)	Tự động (ngôn ngữ thiết bị)
+Pick the language of the app. Auto follows your phone's language.	Chọn ngôn ngữ của ứng dụng. Tự động sẽ theo ngôn ngữ điện thoại.
+Home	Trang chủ
+Flags	Flag
+Shizuku off	Shizuku tắt
+Connected	Đã kết nối

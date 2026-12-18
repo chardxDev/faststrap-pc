@@ -1,0 +1,142 @@
+nav:Home	Home
+nav:Tweaks	Tweaks
+nav:Flags	Flags
+nav:Games	Laro
+nav:Settings	Setting
+nav:System	System
+Tweaks	Mga Tweak
+Settings	Mga Setting
+Games	Mga Laro
+Game Presets	Mga preset ng laro
+System tools	Mga system tool
+Presets	Mga preset
+Profiles	Mga profile
+Tools	Mga tool
+Apply and launch	I-apply at ilunsad
+Roblox tweaks, applied through Shizuku.	Mga tweak ng Roblox, ina-apply gamit ang Shizuku.
+Launch Roblox	Ilunsad ang Roblox
+Restart Roblox	I-restart ang Roblox
+Tweaks selected	Mga napiling tweak
+Roblox was updated	Na-update ang Roblox
+Output appears here.	Dito lalabas ang output.
+Shizuku isn't running	Hindi tumatakbo ang Shizuku
+Don't show again	Huwag nang ipakita
+Got it	Sige
+Open Shizuku	Buksan ang Shizuku
+Grant access	Magbigay ng access
+Developer options	Mga opsyon ng developer
+Show guide on home	Ipakita ang gabay sa home
+Set up Shizuku	I-set up ang Shizuku
+Close	Isara
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	Kailangan ng FastStrap ang Shizuku para i-apply ang mga flag. Mga isang minuto ang setup at gumagana lang kapag nasa Wi-Fi ka.
+Install Shizuku (Google Play or GitHub) and open it.	I-install ang Shizuku (Google Play o GitHub) at buksan ito.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	Sa Shizuku, sa ilalim ng "Simulan sa Wireless debugging", i-tap ang Pairing.
+Tap Developer options (button below, or open it in Settings).	I-tap ang Mga opsyon ng developer (button sa ibaba, o buksan sa Mga Setting).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	I-on ang Wireless debugging gamit ang switch sa kanan. Huwag lang i-tap ang text.
+Now tap the left side of the Wireless debugging text to open its page.	Ngayon, i-tap ang kaliwang bahagi ng text na Wireless debugging para buksan ang page nito.
+Tap "Pair device with pairing code". A six-digit code appears.	I-tap ang "Pair device with pairing code". May lalabas na anim na digit na code.
+Pull down the notification from Shizuku and type the six-digit code into it.	I-pull down ang notification ng Shizuku at i-type ang anim na digit na code.
+Open Shizuku again and tap Start. It should say Shizuku is running.	Buksan ulit ang Shizuku at i-tap ang Start. Dapat nakasulat na tumatakbo ang Shizuku.
+Come back here and tap the pill at the top that says Grant access.	Bumalik dito at i-tap ang button sa itaas na nagsasabing Magbigay ng access.
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	Humihinto ang Shizuku kapag nag-restart ang phone, kaya simulan ito ulit pagkatapos ng bawat reboot (hakbang 8 at 9 lang, hindi na kailangang mag-pair ulit).
+Turn on what you want, then Apply.	I-on ang gusto mo, saka i-tap ang Apply.
+Your own flags, import and export.	Sarili mong mga flag, import at export.
+Tap a game to apply its recommended setup.	I-tap ang laro para i-apply ang inirerekomendang setup.
+Save current setup	I-save ang kasalukuyang setup
+Import profile code	I-import ang profile code
+Add custom FFlag	Magdagdag ng custom FFlag
+Browse flag library	I-browse ang flag library
+View flags	Tingnan ang mga flag
+Export JSON	I-export ang JSON
+Import JSON	I-import ang JSON
+Share my flags	Ibahagi ang mga flag ko
+Remove all	Alisin lahat
+Load	I-load
+Delete	Burahin
+Save mine	I-save ang akin
+Flag history	Kasaysayan ng flag
+Undo last apply	I-undo ang huling apply
+Flag tests	Mga flag test
+Flag packs	Mga flag pack
+No tests yet.	Wala pang test.
+No saved profiles yet.	Wala pang naka-save na profile.
+FPS target	Target na FPS
+Dark mode	Dark mode
+Theme color	Kulay ng tema
+Using:	Gamit:
+Auto	Auto
+Vertical	Patayo
+Horizontal	Pahalang
+Comfortable	Maluwag
+Compact	Siksik
+Spacing	Espasyo
+Screen layout	Layout ng screen
+Permissions	Mga pahintulot
+Roblox version	Bersyon ng Roblox
+Look, Roblox version mode and tools.	Hitsura, mode ng bersyon ng Roblox, at mga tool.
+Confirm before Apply	Kumpirmahin bago mag-apply
+Shows what will change first.	Ipinapakita muna kung ano ang magbabago.
+Clear Roblox cache on Apply	I-clear ang cache ng Roblox sa pag-apply
+Frees space every time you apply.	Nagbibigay ng espasyo sa bawat apply.
+Check for updates on start	Mag-check ng update sa pagbukas
+Looks for a new release on GitHub every time you open the app.	Naghahanap ng bagong release sa GitHub tuwing bubuksan mo ang app.
+No Shizuku mode	Mode na walang Shizuku
+Command log	Command log
+Graphics quality	Kalidad ng graphics
+Performance and battery tools that run around every Roblox launch.	Mga tool sa performance at baterya na tumatakbo sa bawat paglunsad ng Roblox.
+Quick presets (they only set the switches below)	Mga mabilisang preset (ang mga switch sa ibaba lang ang itinatakda)
+Max performance	Pinakamataas na performance
+Save battery	Magtipid ng baterya
+All off	Patayin lahat
+Performance	Performance
+Battery	Baterya
+Floating button	Floating button
+Heat guard	Heat guard
+Kill list	Kill list
+Network focus	Network focus
+Longer screen timeout	Mas mahabang screen timeout
+Fixed brightness	Nakapirming liwanag
+Wi-Fi low latency	Wi-Fi low latency
+Fixed performance mode	Fixed performance mode
+Do Not Disturb	Huwag istorbohin
+Turn off touch vibration	I-off ang vibration sa pagpindot
+Battery saver while playing	Battery saver habang naglalaro
+Live stats in the floating button	Live stats sa floating button
+Restore system settings now	I-restore ngayon ang mga system setting
+Heat limit:	Heat limit:
+When hot:	Kapag mainit:
+Private DNS:	Private DNS:
+Game mode:	Game mode:
+Refresh rate:	Refresh rate:
+Screen brightness:	Liwanag ng screen:
+Battery saver at:	Battery saver sa:
+Yes	Oo
+Cancel	Kanselahin
+Save	I-save
+Copy	Kopyahin
+OK	OK
+Back	Bumalik
+Rename	Palitan ang pangalan
+Import	I-import
+Clear	I-clear
+Later	Mamaya
+Stop	Itigil
+Copied	Nakopya
+Copied to clipboard	Nakopya sa clipboard
+Skip this version	Laktawan ang bersyong ito
+Update available:	May update:
+Couldn't open the link.	Hindi mabuksan ang link.
+Roblox isn't installed.	Hindi naka-install ang Roblox.
+Shizuku isn't installed.	Hindi naka-install ang Shizuku.
+Discord	Discord
+Join Discord	Sumali sa Discord
+Join our Discord server	Sumali sa aming Discord server
+Get help, share setups and hear about updates.	Humingi ng tulong, magbahagi ng setup, at malaman ang mga update.
+Language	Wika
+Language:	Wika:
+Auto (device language)	Auto (wika ng device)
+Pick the language of the app. Auto follows your phone's language.	Piliin ang wika ng app. Sinusunod ng Auto ang wika ng phone mo.
+Home	Home
+Flags	Mga Flag
+Shizuku off	Naka-off ang Shizuku
+Connected	Konektado

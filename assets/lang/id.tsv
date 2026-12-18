@@ -1,0 +1,142 @@
+nav:Home	Beranda
+nav:Tweaks	Tweak
+nav:Flags	Flag
+nav:Games	Game
+nav:Settings	Setelan
+nav:System	Sistem
+Tweaks	Tweak
+Settings	Pengaturan
+Games	Game
+Game Presets	Preset game
+System tools	Alat sistem
+Presets	Preset
+Profiles	Profil
+Tools	Alat
+Apply and launch	Terapkan dan buka
+Roblox tweaks, applied through Shizuku.	Tweak Roblox, diterapkan lewat Shizuku.
+Launch Roblox	Buka Roblox
+Restart Roblox	Mulai ulang Roblox
+Tweaks selected	Tweak dipilih
+Roblox was updated	Roblox diperbarui
+Output appears here.	Hasil muncul di sini.
+Shizuku isn't running	Shizuku tidak berjalan
+Don't show again	Jangan tampilkan lagi
+Got it	Mengerti
+Open Shizuku	Buka Shizuku
+Grant access	Beri akses
+Developer options	Opsi pengembang
+Show guide on home	Tampilkan panduan di beranda
+Set up Shizuku	Siapkan Shizuku
+Close	Tutup
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	FastStrap memerlukan Shizuku untuk menerapkan flag. Penyiapan sekitar satu menit dan hanya bisa saat tersambung Wi-Fi.
+Install Shizuku (Google Play or GitHub) and open it.	Instal Shizuku (Google Play atau GitHub) lalu buka.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	Di Shizuku, di bawah "Mulai lewat Debugging nirkabel", ketuk Pairing.
+Tap Developer options (button below, or open it in Settings).	Ketuk Opsi pengembang (tombol di bawah, atau buka di Pengaturan).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	Aktifkan Debugging nirkabel dengan sakelar di kanan. Jangan hanya mengetuk teksnya.
+Now tap the left side of the Wireless debugging text to open its page.	Sekarang ketuk sisi kiri teks Debugging nirkabel untuk membuka halamannya.
+Tap "Pair device with pairing code". A six-digit code appears.	Ketuk "Pasangkan perangkat dengan kode pemasangan". Kode enam digit akan muncul.
+Pull down the notification from Shizuku and type the six-digit code into it.	Tarik turun notifikasi Shizuku dan ketik kode enam digit.
+Open Shizuku again and tap Start. It should say Shizuku is running.	Buka Shizuku lagi dan ketuk Mulai. Seharusnya tertulis Shizuku sedang berjalan.
+Come back here and tap the pill at the top that says Grant access.	Kembali ke sini dan ketuk tombol di atas yang bertuliskan Beri akses.
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	Shizuku berhenti saat ponsel dimulai ulang, jadi jalankan lagi setiap kali (hanya langkah 8 dan 9, tidak perlu pairing ulang).
+Turn on what you want, then Apply.	Aktifkan yang Anda mau, lalu ketuk Terapkan.
+Your own flags, import and export.	Flag Anda sendiri, impor dan ekspor.
+Tap a game to apply its recommended setup.	Ketuk game untuk menerapkan pengaturan yang disarankan.
+Save current setup	Simpan pengaturan saat ini
+Import profile code	Impor kode profil
+Add custom FFlag	Tambah FFlag kustom
+Browse flag library	Jelajahi pustaka flag
+View flags	Lihat flag
+Export JSON	Ekspor JSON
+Import JSON	Impor JSON
+Share my flags	Bagikan flag saya
+Remove all	Hapus semua
+Load	Muat
+Delete	Hapus
+Save mine	Simpan milik saya
+Flag history	Riwayat flag
+Undo last apply	Urungkan penerapan terakhir
+Flag tests	Uji flag
+Flag packs	Paket flag
+No tests yet.	Belum ada uji.
+No saved profiles yet.	Belum ada profil tersimpan.
+FPS target	Target FPS
+Dark mode	Mode gelap
+Theme color	Warna tema
+Using:	Dipakai:
+Auto	Otomatis
+Vertical	Vertikal
+Horizontal	Horizontal
+Comfortable	Lega
+Compact	Ringkas
+Spacing	Jarak
+Screen layout	Tata letak layar
+Permissions	Izin
+Roblox version	Versi Roblox
+Look, Roblox version mode and tools.	Tampilan, mode versi Roblox, dan alat.
+Confirm before Apply	Konfirmasi sebelum menerapkan
+Shows what will change first.	Menampilkan dulu apa yang akan berubah.
+Clear Roblox cache on Apply	Hapus cache Roblox saat menerapkan
+Frees space every time you apply.	Mengosongkan ruang setiap kali menerapkan.
+Check for updates on start	Cek pembaruan saat dibuka
+Looks for a new release on GitHub every time you open the app.	Mencari rilis baru di GitHub setiap kali Anda membuka aplikasi.
+No Shizuku mode	Mode tanpa Shizuku
+Command log	Log perintah
+Graphics quality	Kualitas grafis
+Performance and battery tools that run around every Roblox launch.	Alat performa dan baterai yang berjalan di setiap peluncuran Roblox.
+Quick presets (they only set the switches below)	Preset cepat (hanya mengatur sakelar di bawah)
+Max performance	Performa maksimal
+Save battery	Hemat baterai
+All off	Semua mati
+Performance	Performa
+Battery	Baterai
+Floating button	Tombol mengambang
+Heat guard	Pelindung panas
+Kill list	Daftar hentikan
+Network focus	Fokus jaringan
+Longer screen timeout	Batas waktu layar lebih lama
+Fixed brightness	Kecerahan tetap
+Wi-Fi low latency	Wi-Fi latensi rendah
+Fixed performance mode	Mode performa tetap
+Do Not Disturb	Jangan ganggu
+Turn off touch vibration	Matikan getaran sentuh
+Battery saver while playing	Penghemat baterai saat bermain
+Live stats in the floating button	Statistik langsung di tombol mengambang
+Restore system settings now	Pulihkan pengaturan sistem sekarang
+Heat limit:	Batas panas:
+When hot:	Saat panas:
+Private DNS:	DNS pribadi:
+Game mode:	Mode game:
+Refresh rate:	Refresh rate:
+Screen brightness:	Kecerahan layar:
+Battery saver at:	Penghemat baterai di:
+Yes	Ya
+Cancel	Batal
+Save	Simpan
+Copy	Salin
+OK	OK
+Back	Kembali
+Rename	Ganti nama
+Import	Impor
+Clear	Hapus
+Later	Nanti
+Stop	Berhenti
+Copied	Disalin
+Copied to clipboard	Disalin ke papan klip
+Skip this version	Lewati versi ini
+Update available:	Pembaruan tersedia:
+Couldn't open the link.	Tidak dapat membuka tautan.
+Roblox isn't installed.	Roblox belum terpasang.
+Shizuku isn't installed.	Shizuku belum terpasang.
+Discord	Discord
+Join Discord	Gabung Discord
+Join our Discord server	Gabung server Discord kami
+Get help, share setups and hear about updates.	Dapatkan bantuan, bagikan pengaturan, dan ikuti kabar pembaruan.
+Language	Bahasa
+Language:	Bahasa:
+Auto (device language)	Otomatis (bahasa perangkat)
+Pick the language of the app. Auto follows your phone's language.	Pilih bahasa aplikasi. Otomatis mengikuti bahasa ponsel Anda.
+Home	Beranda
+Flags	Flag
+Shizuku off	Shizuku mati
+Connected	Terhubung

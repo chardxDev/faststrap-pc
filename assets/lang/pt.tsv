@@ -1,0 +1,142 @@
+nav:Home	Início
+nav:Tweaks	Ajustes
+nav:Flags	Flags
+nav:Games	Jogos
+nav:Settings	Config.
+nav:System	Sistema
+Tweaks	Ajustes
+Settings	Configurações
+Games	Jogos
+Game Presets	Predefinições de jogos
+System tools	Ferramentas do sistema
+Presets	Predefinições
+Profiles	Perfis
+Tools	Ferramentas
+Apply and launch	Aplicar e iniciar
+Roblox tweaks, applied through Shizuku.	Ajustes do Roblox, aplicados via Shizuku.
+Launch Roblox	Abrir o Roblox
+Restart Roblox	Reiniciar o Roblox
+Tweaks selected	Ajustes selecionados
+Roblox was updated	O Roblox foi atualizado
+Output appears here.	A saída aparece aqui.
+Shizuku isn't running	O Shizuku não está em execução
+Don't show again	Não mostrar novamente
+Got it	Entendi
+Open Shizuku	Abrir o Shizuku
+Grant access	Conceder acesso
+Developer options	Opções do desenvolvedor
+Show guide on home	Mostrar guia na tela inicial
+Set up Shizuku	Configurar o Shizuku
+Close	Fechar
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	O FastStrap precisa do Shizuku para aplicar flags. A configuração leva cerca de um minuto e só funciona com Wi-Fi.
+Install Shizuku (Google Play or GitHub) and open it.	Instale o Shizuku (Google Play ou GitHub) e abra-o.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	No Shizuku, em «Iniciar via depuração sem fio», toque em Parear.
+Tap Developer options (button below, or open it in Settings).	Toque em Opções do desenvolvedor (botão abaixo, ou abra nas Configurações).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	Ative a depuração sem fio com o botão da direita. Não toque apenas no texto.
+Now tap the left side of the Wireless debugging text to open its page.	Agora toque no lado esquerdo do texto «Depuração sem fio» para abrir a página.
+Tap "Pair device with pairing code". A six-digit code appears.	Toque em «Parear dispositivo com código de pareamento». Aparece um código de seis dígitos.
+Pull down the notification from Shizuku and type the six-digit code into it.	Puxe a notificação do Shizuku e digite o código de seis dígitos.
+Open Shizuku again and tap Start. It should say Shizuku is running.	Abra o Shizuku de novo e toque em Iniciar. Deve aparecer que o Shizuku está em execução.
+Come back here and tap the pill at the top that says Grant access.	Volte aqui e toque no botão no topo que diz Conceder acesso.
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	O Shizuku para ao reiniciar o celular, então inicie-o de novo após cada reinicialização (só os passos 8 e 9, sem parear de novo).
+Turn on what you want, then Apply.	Ative o que quiser e depois toque em Aplicar.
+Your own flags, import and export.	Seus próprios flags, importar e exportar.
+Tap a game to apply its recommended setup.	Toque em um jogo para aplicar a configuração recomendada.
+Save current setup	Salvar configuração atual
+Import profile code	Importar código de perfil
+Add custom FFlag	Adicionar FFlag próprio
+Browse flag library	Explorar biblioteca de flags
+View flags	Ver flags
+Export JSON	Exportar JSON
+Import JSON	Importar JSON
+Share my flags	Compartilhar meus flags
+Remove all	Remover tudo
+Load	Carregar
+Delete	Excluir
+Save mine	Salvar o meu
+Flag history	Histórico de flags
+Undo last apply	Desfazer a última aplicação
+Flag tests	Testes de flags
+Flag packs	Pacotes de flags
+No tests yet.	Ainda não há testes.
+No saved profiles yet.	Ainda não há perfis salvos.
+FPS target	Meta de FPS
+Dark mode	Modo escuro
+Theme color	Cor do tema
+Using:	Em uso:
+Auto	Automático
+Vertical	Vertical
+Horizontal	Horizontal
+Comfortable	Confortável
+Compact	Compacto
+Spacing	Espaçamento
+Screen layout	Layout da tela
+Permissions	Permissões
+Roblox version	Versão do Roblox
+Look, Roblox version mode and tools.	Aparência, modo de versão do Roblox e ferramentas.
+Confirm before Apply	Confirmar antes de aplicar
+Shows what will change first.	Mostra primeiro o que vai mudar.
+Clear Roblox cache on Apply	Limpar cache do Roblox ao aplicar
+Frees space every time you apply.	Libera espaço toda vez que você aplica.
+Check for updates on start	Verificar atualizações ao iniciar
+Looks for a new release on GitHub every time you open the app.	Procura uma nova versão no GitHub toda vez que você abre o app.
+No Shizuku mode	Modo sem Shizuku
+Command log	Registro de comandos
+Graphics quality	Qualidade gráfica
+Performance and battery tools that run around every Roblox launch.	Ferramentas de desempenho e bateria que atuam a cada abertura do Roblox.
+Quick presets (they only set the switches below)	Predefinições rápidas (só ajustam os botões abaixo)
+Max performance	Desempenho máximo
+Save battery	Economizar bateria
+All off	Tudo desligado
+Performance	Desempenho
+Battery	Bateria
+Floating button	Botão flutuante
+Heat guard	Proteção térmica
+Kill list	Lista de encerramento
+Network focus	Foco na rede
+Longer screen timeout	Tempo de tela maior
+Fixed brightness	Brilho fixo
+Wi-Fi low latency	Wi-Fi de baixa latência
+Fixed performance mode	Modo de desempenho fixo
+Do Not Disturb	Não perturbe
+Turn off touch vibration	Desativar vibração ao toque
+Battery saver while playing	Economia de bateria ao jogar
+Live stats in the floating button	Estatísticas ao vivo no botão flutuante
+Restore system settings now	Restaurar configurações do sistema agora
+Heat limit:	Limite de temperatura:
+When hot:	Quando esquentar:
+Private DNS:	DNS privado:
+Game mode:	Modo de jogo:
+Refresh rate:	Taxa de atualização:
+Screen brightness:	Brilho da tela:
+Battery saver at:	Economia de bateria em:
+Yes	Sim
+Cancel	Cancelar
+Save	Salvar
+Copy	Copiar
+OK	OK
+Back	Voltar
+Rename	Renomear
+Import	Importar
+Clear	Limpar
+Later	Mais tarde
+Stop	Parar
+Copied	Copiado
+Copied to clipboard	Copiado para a área de transferência
+Skip this version	Ignorar esta versão
+Update available:	Atualização disponível:
+Couldn't open the link.	Não foi possível abrir o link.
+Roblox isn't installed.	O Roblox não está instalado.
+Shizuku isn't installed.	O Shizuku não está instalado.
+Discord	Discord
+Join Discord	Entrar no Discord
+Join our Discord server	Entre no nosso servidor do Discord
+Get help, share setups and hear about updates.	Peça ajuda, compartilhe configurações e saiba das novidades.
+Language	Idioma
+Language:	Idioma:
+Auto (device language)	Automático (idioma do dispositivo)
+Pick the language of the app. Auto follows your phone's language.	Escolha o idioma do app. Automático segue o idioma do celular.
+Home	Início
+Flags	Flags
+Shizuku off	Shizuku desligado
+Connected	Conectado

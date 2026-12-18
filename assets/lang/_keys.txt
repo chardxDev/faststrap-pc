@@ -1,0 +1,136 @@
+Add custom FFlag
+All off
+Apply and launch
+Auto
+Auto (device language)
+Back
+Battery
+Battery saver at:
+Battery saver while playing
+Browse flag library
+Cancel
+Check for updates on start
+Clear
+Clear Roblox cache on Apply
+Close
+Come back here and tap the pill at the top that says Grant access.
+Comfortable
+Command log
+Compact
+Confirm before Apply
+Connected
+Copied
+Copied to clipboard
+Copy
+Couldn't open the link.
+Dark mode
+Delete
+Developer options
+Discord
+Do Not Disturb
+Don't show again
+Export JSON
+FPS target
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.
+Fixed brightness
+Fixed performance mode
+Flag history
+Flag packs
+Flag tests
+Flags
+Floating button
+Frees space every time you apply.
+Game Presets
+Game mode:
+Games
+Get help, share setups and hear about updates.
+Got it
+Grant access
+Graphics quality
+Heat guard
+Heat limit:
+Home
+Horizontal
+Import
+Import JSON
+Import profile code
+In Shizuku, under "Start via Wireless debugging", tap Pairing.
+Install Shizuku (Google Play or GitHub) and open it.
+Join Discord
+Join our Discord server
+Kill list
+Language
+Language:
+Later
+Launch Roblox
+Live stats in the floating button
+Load
+Longer screen timeout
+Look, Roblox version mode and tools.
+Looks for a new release on GitHub every time you open the app.
+Max performance
+Network focus
+No Shizuku mode
+No saved profiles yet.
+No tests yet.
+Now tap the left side of the Wireless debugging text to open its page.
+OK
+Open Shizuku
+Open Shizuku again and tap Start. It should say Shizuku is running.
+Output appears here.
+Performance
+Performance and battery tools that run around every Roblox launch.
+Permissions
+Pick the language of the app. Auto follows your phone's language.
+Presets
+Private DNS:
+Profiles
+Pull down the notification from Shizuku and type the six-digit code into it.
+Quick presets (they only set the switches below)
+Refresh rate:
+Remove all
+Rename
+Restart Roblox
+Restore system settings now
+Roblox isn't installed.
+Roblox tweaks, applied through Shizuku.
+Roblox version
+Roblox was updated
+Save
+Save battery
+Save current setup
+Save mine
+Screen brightness:
+Screen layout
+Set up Shizuku
+Settings
+Share my flags
+Shizuku isn't installed.
+Shizuku isn't running
+Shizuku off
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).
+Show guide on home
+Shows what will change first.
+Skip this version
+Spacing
+Stop
+System tools
+Tap "Pair device with pairing code". A six-digit code appears.
+Tap Developer options (button below, or open it in Settings).
+Tap a game to apply its recommended setup.
+Theme color
+Tools
+Turn off touch vibration
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.
+Turn on what you want, then Apply.
+Tweaks
+Tweaks selected
+Undo last apply
+Update available:
+Using:
+Vertical
+View flags
+When hot:
+Wi-Fi low latency
+Yes
+Your own flags, import and export.

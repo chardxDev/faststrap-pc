@@ -1,0 +1,8 @@
+Font presets bundled with FastStrap, unmodified. All five come from the Google Fonts
+repository and are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+
+Bangers          - Copyright 2010 The Bangers Project Authors
+Bebas Neue       - Copyright 2019 The Bebas Neue Project Authors
+Creepster        - Copyright (c) 2011, Font Diner, Inc
+Pacifico         - Copyright 2018 The Pacifico Project Authors
+Press Start 2P   - Copyright 2012 The Press Start 2P Project Authors

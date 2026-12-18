@@ -1,0 +1,142 @@
+nav:Home	الرئيسية
+nav:Tweaks	التعديلات
+nav:Flags	الأعلام
+nav:Games	الألعاب
+nav:Settings	الإعدادات
+nav:System	النظام
+Tweaks	التعديلات
+Settings	الإعدادات
+Games	الألعاب
+Game Presets	إعدادات الألعاب المسبقة
+System tools	أدوات النظام
+Presets	الإعدادات المسبقة
+Profiles	الملفات الشخصية
+Tools	الأدوات
+Apply and launch	تطبيق وتشغيل
+Roblox tweaks, applied through Shizuku.	تعديلات Roblox تُطبَّق عبر Shizuku.
+Launch Roblox	تشغيل Roblox
+Restart Roblox	إعادة تشغيل Roblox
+Tweaks selected	التعديلات المحددة
+Roblox was updated	تم تحديث Roblox
+Output appears here.	تظهر النتيجة هنا.
+Shizuku isn't running	Shizuku لا يعمل
+Don't show again	عدم الإظهار مجددًا
+Got it	حسنًا
+Open Shizuku	فتح Shizuku
+Grant access	منح الوصول
+Developer options	خيارات المطور
+Show guide on home	إظهار الدليل في الرئيسية
+Set up Shizuku	إعداد Shizuku
+Close	إغلاق
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	يحتاج FastStrap إلى Shizuku لتطبيق الأعلام. يستغرق الإعداد نحو دقيقة ولا يعمل إلا عبر Wi-Fi.
+Install Shizuku (Google Play or GitHub) and open it.	ثبّت Shizuku (من Google Play أو GitHub) وافتحه.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	في Shizuku، ضمن «البدء عبر التصحيح اللاسلكي»، اضغط على الاقتران.
+Tap Developer options (button below, or open it in Settings).	اضغط على خيارات المطور (الزر أدناه، أو افتحها من الإعدادات).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	فعّل التصحيح اللاسلكي بالمفتاح على اليمين. لا تضغط على النص فقط.
+Now tap the left side of the Wireless debugging text to open its page.	الآن اضغط على الجزء الأيسر من نص التصحيح اللاسلكي لفتح صفحته.
+Tap "Pair device with pairing code". A six-digit code appears.	اضغط على «إقران الجهاز برمز الإقران». سيظهر رمز من ستة أرقام.
+Pull down the notification from Shizuku and type the six-digit code into it.	اسحب إشعار Shizuku للأسفل وأدخل الرمز المكوّن من ستة أرقام.
+Open Shizuku again and tap Start. It should say Shizuku is running.	افتح Shizuku مرة أخرى واضغط على «بدء». يجب أن يظهر أن Shizuku يعمل.
+Come back here and tap the pill at the top that says Grant access.	عد إلى هنا واضغط على الزر العلوي «منح الوصول».
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	يتوقف Shizuku عند إعادة تشغيل الهاتف، لذا شغّله مجددًا بعد كل إعادة تشغيل (الخطوتان 8 و9 فقط، دون إعادة الإقران).
+Turn on what you want, then Apply.	فعّل ما تريد ثم اضغط على تطبيق.
+Your own flags, import and export.	أعلامك الخاصة، استيراد وتصدير.
+Tap a game to apply its recommended setup.	اضغط على لعبة لتطبيق الإعداد الموصى به.
+Save current setup	حفظ الإعداد الحالي
+Import profile code	استيراد رمز الملف الشخصي
+Add custom FFlag	إضافة FFlag مخصص
+Browse flag library	تصفح مكتبة الأعلام
+View flags	عرض الأعلام
+Export JSON	تصدير JSON
+Import JSON	استيراد JSON
+Share my flags	مشاركة أعلامي
+Remove all	إزالة الكل
+Load	تحميل
+Delete	حذف
+Save mine	حفظ إعدادي
+Flag history	سجل الأعلام
+Undo last apply	التراجع عن آخر تطبيق
+Flag tests	اختبارات الأعلام
+Flag packs	حزم الأعلام
+No tests yet.	لا توجد اختبارات بعد.
+No saved profiles yet.	لا توجد ملفات شخصية محفوظة بعد.
+FPS target	هدف FPS
+Dark mode	الوضع الداكن
+Theme color	لون السمة
+Using:	قيد الاستخدام:
+Auto	تلقائي
+Vertical	عمودي
+Horizontal	أفقي
+Comfortable	مريح
+Compact	مضغوط
+Spacing	التباعد
+Screen layout	تخطيط الشاشة
+Permissions	الأذونات
+Roblox version	إصدار Roblox
+Look, Roblox version mode and tools.	المظهر ووضع إصدار Roblox والأدوات.
+Confirm before Apply	التأكيد قبل التطبيق
+Shows what will change first.	يعرض ما سيتغير أولًا.
+Clear Roblox cache on Apply	مسح ذاكرة Roblox المؤقتة عند التطبيق
+Frees space every time you apply.	يحرر مساحة في كل مرة تطبق فيها.
+Check for updates on start	التحقق من التحديثات عند البدء
+Looks for a new release on GitHub every time you open the app.	يبحث عن إصدار جديد على GitHub في كل مرة تفتح فيها التطبيق.
+No Shizuku mode	وضع بدون Shizuku
+Command log	سجل الأوامر
+Graphics quality	جودة الرسومات
+Performance and battery tools that run around every Roblox launch.	أدوات الأداء والبطارية التي تعمل مع كل تشغيل لـ Roblox.
+Quick presets (they only set the switches below)	إعدادات سريعة (تضبط المفاتيح أدناه فقط)
+Max performance	أقصى أداء
+Save battery	توفير البطارية
+All off	إيقاف الكل
+Performance	الأداء
+Battery	البطارية
+Floating button	الزر العائم
+Heat guard	حماية الحرارة
+Kill list	قائمة الإيقاف
+Network focus	تركيز الشبكة
+Longer screen timeout	مهلة شاشة أطول
+Fixed brightness	سطوع ثابت
+Wi-Fi low latency	واي فاي منخفض التأخير
+Fixed performance mode	وضع أداء ثابت
+Do Not Disturb	عدم الإزعاج
+Turn off touch vibration	إيقاف اهتزاز اللمس
+Battery saver while playing	توفير الطاقة أثناء اللعب
+Live stats in the floating button	إحصاءات مباشرة في الزر العائم
+Restore system settings now	استعادة إعدادات النظام الآن
+Heat limit:	حد الحرارة:
+When hot:	عند السخونة:
+Private DNS:	DNS الخاص:
+Game mode:	وضع اللعبة:
+Refresh rate:	معدل التحديث:
+Screen brightness:	سطوع الشاشة:
+Battery saver at:	توفير الطاقة عند:
+Yes	نعم
+Cancel	إلغاء
+Save	حفظ
+Copy	نسخ
+OK	موافق
+Back	رجوع
+Rename	إعادة تسمية
+Import	استيراد
+Clear	مسح
+Later	لاحقًا
+Stop	إيقاف
+Copied	تم النسخ
+Copied to clipboard	تم النسخ إلى الحافظة
+Skip this version	تخطي هذا الإصدار
+Update available:	تحديث متاح:
+Couldn't open the link.	تعذّر فتح الرابط.
+Roblox isn't installed.	Roblox غير مثبّت.
+Shizuku isn't installed.	Shizuku غير مثبّت.
+Discord	Discord
+Join Discord	انضم إلى Discord
+Join our Discord server	انضم إلى خادم Discord الخاص بنا
+Get help, share setups and hear about updates.	احصل على المساعدة وشارك الإعدادات وتابع التحديثات.
+Language	اللغة
+Language:	اللغة:
+Auto (device language)	تلقائي (لغة الجهاز)
+Pick the language of the app. Auto follows your phone's language.	اختر لغة التطبيق. الوضع التلقائي يتبع لغة هاتفك.
+Home	الرئيسية
+Flags	الأعلام
+Shizuku off	Shizuku متوقف
+Connected	متصل

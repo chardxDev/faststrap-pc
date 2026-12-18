@@ -1,0 +1,142 @@
+nav:Home	홈
+nav:Tweaks	트윅
+nav:Flags	플래그
+nav:Games	게임
+nav:Settings	설정
+nav:System	시스템
+Tweaks	트윅
+Settings	설정
+Games	게임
+Game Presets	게임 프리셋
+System tools	시스템 도구
+Presets	프리셋
+Profiles	프로필
+Tools	도구
+Apply and launch	적용 후 실행
+Roblox tweaks, applied through Shizuku.	Shizuku로 적용하는 Roblox 트윅.
+Launch Roblox	Roblox 실행
+Restart Roblox	Roblox 다시 시작
+Tweaks selected	선택된 트윅
+Roblox was updated	Roblox가 업데이트되었습니다
+Output appears here.	여기에 출력이 표시됩니다.
+Shizuku isn't running	Shizuku가 실행 중이 아닙니다
+Don't show again	다시 표시 안 함
+Got it	확인
+Open Shizuku	Shizuku 열기
+Grant access	접근 허용
+Developer options	개발자 옵션
+Show guide on home	홈에 가이드 표시
+Set up Shizuku	Shizuku 설정
+Close	닫기
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	FastStrap은 플래그를 적용하려면 Shizuku가 필요합니다. 설정에는 약 1분이 걸리며 Wi-Fi에서만 작동합니다.
+Install Shizuku (Google Play or GitHub) and open it.	Shizuku(Google Play 또는 GitHub)를 설치하고 엽니다.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	Shizuku의 "무선 디버깅으로 시작" 아래에서 페어링을 누릅니다.
+Tap Developer options (button below, or open it in Settings).	개발자 옵션을 누릅니다(아래 버튼 또는 설정에서 엽니다).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	오른쪽 스위치로 무선 디버깅을 켭니다. 글자만 누르지 마세요.
+Now tap the left side of the Wireless debugging text to open its page.	이제 무선 디버깅 글자의 왼쪽 부분을 눌러 해당 페이지를 엽니다.
+Tap "Pair device with pairing code". A six-digit code appears.	"페어링 코드로 기기 페어링"을 누릅니다. 6자리 코드가 나타납니다.
+Pull down the notification from Shizuku and type the six-digit code into it.	Shizuku 알림을 내려서 6자리 코드를 입력합니다.
+Open Shizuku again and tap Start. It should say Shizuku is running.	Shizuku를 다시 열고 시작을 누릅니다. "Shizuku 실행 중"이라고 표시되어야 합니다.
+Come back here and tap the pill at the top that says Grant access.	여기로 돌아와 상단의 '접근 허용' 버튼을 누릅니다.
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	Shizuku는 휴대폰을 재부팅하면 중지되므로 재부팅할 때마다 다시 시작하세요(8, 9단계만, 다시 페어링할 필요 없음).
+Turn on what you want, then Apply.	원하는 것을 켠 뒤 적용을 누르세요.
+Your own flags, import and export.	나만의 플래그, 가져오기와 내보내기.
+Tap a game to apply its recommended setup.	게임을 누르면 권장 설정이 적용됩니다.
+Save current setup	현재 설정 저장
+Import profile code	프로필 코드 가져오기
+Add custom FFlag	사용자 FFlag 추가
+Browse flag library	플래그 라이브러리 둘러보기
+View flags	플래그 보기
+Export JSON	JSON 내보내기
+Import JSON	JSON 가져오기
+Share my flags	내 플래그 공유
+Remove all	모두 삭제
+Load	불러오기
+Delete	삭제
+Save mine	내 설정 저장
+Flag history	플래그 기록
+Undo last apply	마지막 적용 되돌리기
+Flag tests	플래그 테스트
+Flag packs	플래그 팩
+No tests yet.	아직 테스트가 없습니다.
+No saved profiles yet.	저장된 프로필이 없습니다.
+FPS target	목표 FPS
+Dark mode	다크 모드
+Theme color	테마 색상
+Using:	사용 중:
+Auto	자동
+Vertical	세로
+Horizontal	가로
+Comfortable	여유롭게
+Compact	컴팩트
+Spacing	간격
+Screen layout	화면 레이아웃
+Permissions	권한
+Roblox version	Roblox 버전
+Look, Roblox version mode and tools.	모양, Roblox 버전 모드, 도구.
+Confirm before Apply	적용 전에 확인
+Shows what will change first.	먼저 무엇이 바뀌는지 보여줍니다.
+Clear Roblox cache on Apply	적용할 때 Roblox 캐시 삭제
+Frees space every time you apply.	적용할 때마다 공간을 확보합니다.
+Check for updates on start	시작 시 업데이트 확인
+Looks for a new release on GitHub every time you open the app.	앱을 열 때마다 GitHub에서 새 릴리스를 확인합니다.
+No Shizuku mode	Shizuku 없이 사용 모드
+Command log	명령 로그
+Graphics quality	그래픽 품질
+Performance and battery tools that run around every Roblox launch.	Roblox를 실행할 때마다 작동하는 성능 및 배터리 도구.
+Quick presets (they only set the switches below)	빠른 프리셋(아래 스위치만 설정합니다)
+Max performance	최고 성능
+Save battery	배터리 절약
+All off	모두 끄기
+Performance	성능
+Battery	배터리
+Floating button	플로팅 버튼
+Heat guard	발열 보호
+Kill list	종료 목록
+Network focus	네트워크 집중
+Longer screen timeout	화면 꺼짐 시간 늘리기
+Fixed brightness	밝기 고정
+Wi-Fi low latency	Wi-Fi 저지연
+Fixed performance mode	고정 성능 모드
+Do Not Disturb	방해 금지
+Turn off touch vibration	터치 진동 끄기
+Battery saver while playing	플레이 중 절전 모드
+Live stats in the floating button	플로팅 버튼에 실시간 정보 표시
+Restore system settings now	시스템 설정 지금 복원
+Heat limit:	발열 한도:
+When hot:	뜨거울 때:
+Private DNS:	비공개 DNS:
+Game mode:	게임 모드:
+Refresh rate:	주사율:
+Screen brightness:	화면 밝기:
+Battery saver at:	절전 모드 시작:
+Yes	예
+Cancel	취소
+Save	저장
+Copy	복사
+OK	확인
+Back	뒤로
+Rename	이름 바꾸기
+Import	가져오기
+Clear	지우기
+Later	나중에
+Stop	중지
+Copied	복사됨
+Copied to clipboard	클립보드에 복사됨
+Skip this version	이 버전 건너뛰기
+Update available:	업데이트 가능:
+Couldn't open the link.	링크를 열 수 없습니다.
+Roblox isn't installed.	Roblox가 설치되어 있지 않습니다.
+Shizuku isn't installed.	Shizuku가 설치되어 있지 않습니다.
+Discord	Discord
+Join Discord	Discord 참여
+Join our Discord server	공식 Discord 서버에 참여하세요
+Get help, share setups and hear about updates.	도움을 받고, 설정을 공유하고, 업데이트 소식을 확인하세요.
+Language	언어
+Language:	언어:
+Auto (device language)	자동(기기 언어)
+Pick the language of the app. Auto follows your phone's language.	앱 언어를 선택하세요. 자동은 휴대폰 언어를 따릅니다.
+Home	홈
+Flags	플래그
+Shizuku off	Shizuku 꺼짐
+Connected	연결됨

@@ -1,0 +1,142 @@
+nav:Home	ホーム
+nav:Tweaks	調整
+nav:Flags	フラグ
+nav:Games	ゲーム
+nav:Settings	設定
+nav:System	システム
+Tweaks	調整
+Settings	設定
+Games	ゲーム
+Game Presets	ゲームプリセット
+System tools	システムツール
+Presets	プリセット
+Profiles	プロファイル
+Tools	ツール
+Apply and launch	適用して起動
+Roblox tweaks, applied through Shizuku.	Shizuku で適用する Roblox の調整。
+Launch Roblox	Roblox を起動
+Restart Roblox	Roblox を再起動
+Tweaks selected	選択した調整
+Roblox was updated	Roblox が更新されました
+Output appears here.	ここに出力が表示されます。
+Shizuku isn't running	Shizuku が起動していません
+Don't show again	今後表示しない
+Got it	了解
+Open Shizuku	Shizuku を開く
+Grant access	アクセスを許可
+Developer options	開発者向けオプション
+Show guide on home	ホームにガイドを表示
+Set up Shizuku	Shizuku をセットアップ
+Close	閉じる
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	FastStrap がフラグを適用するには Shizuku が必要です。設定には約 1 分かかり、Wi-Fi 接続中のみ使えます。
+Install Shizuku (Google Play or GitHub) and open it.	Shizuku(Google Play または GitHub)をインストールして開きます。
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	Shizuku の「ワイヤレスデバッグで開始」の下にある「ペア設定」をタップします。
+Tap Developer options (button below, or open it in Settings).	開発者向けオプションをタップします(下のボタン、または設定から開きます)。
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	右側のスイッチでワイヤレスデバッグをオンにします。文字だけをタップしないでください。
+Now tap the left side of the Wireless debugging text to open its page.	次に、ワイヤレスデバッグの文字の左側をタップしてページを開きます。
+Tap "Pair device with pairing code". A six-digit code appears.	「ペア設定コードによるデバイスのペア設定」をタップします。6 桁のコードが表示されます。
+Pull down the notification from Shizuku and type the six-digit code into it.	Shizuku の通知を引き下げ、6 桁のコードを入力します。
+Open Shizuku again and tap Start. It should say Shizuku is running.	もう一度 Shizuku を開き、「開始」をタップします。「Shizuku は実行中です」と表示されるはずです。
+Come back here and tap the pill at the top that says Grant access.	ここに戻り、上部の「アクセスを許可」をタップします。
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	Shizuku はスマホを再起動すると停止するので、再起動のたびに起動し直してください(手順 8 と 9 のみ、再ペア設定は不要)。
+Turn on what you want, then Apply.	必要なものをオンにして、適用をタップします。
+Your own flags, import and export.	自分のフラグ、インポートとエクスポート。
+Tap a game to apply its recommended setup.	ゲームをタップすると、おすすめの設定が適用されます。
+Save current setup	現在の設定を保存
+Import profile code	プロファイルコードをインポート
+Add custom FFlag	カスタム FFlag を追加
+Browse flag library	フラグライブラリを見る
+View flags	フラグを表示
+Export JSON	JSON をエクスポート
+Import JSON	JSON をインポート
+Share my flags	自分のフラグを共有
+Remove all	すべて削除
+Load	読み込む
+Delete	削除
+Save mine	自分用に保存
+Flag history	フラグ履歴
+Undo last apply	直前の適用を元に戻す
+Flag tests	フラグテスト
+Flag packs	フラグパック
+No tests yet.	まだテストはありません。
+No saved profiles yet.	保存済みのプロファイルはまだありません。
+FPS target	目標 FPS
+Dark mode	ダークモード
+Theme color	テーマカラー
+Using:	使用中:
+Auto	自動
+Vertical	縦
+Horizontal	横
+Comfortable	ゆったり
+Compact	コンパクト
+Spacing	間隔
+Screen layout	画面レイアウト
+Permissions	権限
+Roblox version	Roblox のバージョン
+Look, Roblox version mode and tools.	外観、Roblox のバージョンモード、ツール。
+Confirm before Apply	適用前に確認
+Shows what will change first.	変更内容を先に表示します。
+Clear Roblox cache on Apply	適用時に Roblox のキャッシュを消去
+Frees space every time you apply.	適用するたびに空き容量を増やします。
+Check for updates on start	起動時に更新を確認
+Looks for a new release on GitHub every time you open the app.	アプリを開くたびに GitHub で新しいリリースを確認します。
+No Shizuku mode	Shizuku なしモード
+Command log	コマンドログ
+Graphics quality	グラフィック品質
+Performance and battery tools that run around every Roblox launch.	Roblox を起動するたびに動作するパフォーマンスとバッテリーのツール。
+Quick presets (they only set the switches below)	クイックプリセット(下のスイッチを設定するだけです)
+Max performance	最大パフォーマンス
+Save battery	バッテリー節約
+All off	すべてオフ
+Performance	パフォーマンス
+Battery	バッテリー
+Floating button	フローティングボタン
+Heat guard	熱ガード
+Kill list	停止リスト
+Network focus	ネットワーク集中
+Longer screen timeout	画面消灯までの時間を延長
+Fixed brightness	明るさを固定
+Wi-Fi low latency	Wi-Fi 低遅延
+Fixed performance mode	固定パフォーマンスモード
+Do Not Disturb	サイレントモード
+Turn off touch vibration	タッチ振動をオフ
+Battery saver while playing	プレイ中はバッテリーセーバー
+Live stats in the floating button	フローティングボタンにライブ統計を表示
+Restore system settings now	システム設定を今すぐ元に戻す
+Heat limit:	発熱の上限:
+When hot:	高温時:
+Private DNS:	プライベート DNS:
+Game mode:	ゲームモード:
+Refresh rate:	リフレッシュレート:
+Screen brightness:	画面の明るさ:
+Battery saver at:	バッテリーセーバー開始:
+Yes	はい
+Cancel	キャンセル
+Save	保存
+Copy	コピー
+OK	OK
+Back	戻る
+Rename	名前を変更
+Import	インポート
+Clear	クリア
+Later	後で
+Stop	停止
+Copied	コピーしました
+Copied to clipboard	クリップボードにコピーしました
+Skip this version	このバージョンをスキップ
+Update available:	アップデートあり:
+Couldn't open the link.	リンクを開けませんでした。
+Roblox isn't installed.	Roblox がインストールされていません。
+Shizuku isn't installed.	Shizuku がインストールされていません。
+Discord	Discord
+Join Discord	Discord に参加
+Join our Discord server	公式 Discord サーバーに参加
+Get help, share setups and hear about updates.	質問したり、設定を共有したり、アップデート情報を受け取れます。
+Language	言語
+Language:	言語:
+Auto (device language)	自動(端末の言語)
+Pick the language of the app. Auto follows your phone's language.	アプリの言語を選びます。「自動」は端末の言語に従います。
+Home	ホーム
+Flags	フラグ
+Shizuku off	Shizuku オフ
+Connected	接続済み

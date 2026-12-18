@@ -1,0 +1,1237 @@
+{
+ "sections": [
+  {
+   "name": "Performance",
+   "tweaks": [
+    {
+     "id": "boost",
+     "title": "One-tap graphics boost",
+     "desc": "Lowers anti-aliasing, post-processing and grass in one switch to favor FPS.",
+     "flags": {
+      "FIntDebugForceMSAASamples": 1,
+      "DFIntRenderPostFxBasePixelCount": 0,
+      "FFlagBloomFrmCutoff": true,
+      "FIntFRMMaxGrassDistance": 0,
+      "FIntFRMMinGrassDistance": 0
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "fpsmenu",
+     "title": "Unlock FPS in Roblox settings",
+     "desc": "Removes the target FPS limit and adds the frame rate option to Roblox's own graphics settings, so you can pick the cap in the game menu. Don't combine with Uncap FPS.",
+     "flags": {
+      "FFlagGameBasicSettingsFramerateCap5": "True",
+      "DFIntTaskSchedulerTargetFps": "0"
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "unlock",
+     "title": "Uncap FPS",
+     "desc": "Raises the FPS cap to 9999. Pair it with VSync off in Roblox's graphics settings.",
+     "flags": {
+      "DFIntTaskSchedulerTargetFps": 9999,
+      "FFlagTaskSchedulerLimitTargetFpsTo2402": false
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "fps",
+     "title": "FPS counter",
+     "desc": "Shows the Roblox FPS overlay.",
+     "flags": {
+      "FFlagDebugDisplayFPS": true
+     },
+     "risk": "safe",
+     "allowlisted": true
+    },
+    {
+     "id": "perf",
+     "title": "Performance mode",
+     "desc": "Optimizes part rendering and spreads animation work across threads. It also turns on mesh vertex buffer optimization and keeps Roblox's new effect model on. Those last two come from Roblox's flag list and their effect is not confirmed.",
+     "flags": {
+      "DFFlagOptimizePartsInPart": true,
+      "FFlagAnimationLodBoneEnabled": true,
+      "FIntAnimationParallelThreadMax": 2,
+      "FIntHumanoidParallelThreadMax": 2,
+      "FIntRenderMeshOptimizeVertexBuffer": 1,
+      "FFlagPerformanceControlNewEffectModel4": true
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "drs",
+     "title": "Dynamic resolution",
+     "desc": "Lowers render resolution on demand to hold your FPS.",
+     "flags": {
+      "FFlagAutomaticDRS": true,
+      "FFlagDRSBasicManagement": true,
+      "FFlagAutomaticDRSEnableLowDPI": true,
+      "FFlagAutomaticDRSUseGpuTime": true,
+      "FIntAutomaticDRSHundredthPercent": 50
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "drs_ft",
+     "title": "Dynamic resolution (frame time)",
+     "desc": "Turns on the dynamic resolution flags from Roblox's flag list and lets them judge by frame time instead of GPU time. Roblox controls these flags with an experiment, so it may ignore them. Use the Compare test to check it.",
+     "flags": {
+      "DFFlagAutomaticDRS_IXP": true,
+      "DFFlagAutomaticDRSUseFrameTime_IXP": true
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    },
+    {
+     "id": "altenter",
+     "title": "Alt+Enter fullscreen fix",
+     "desc": "Lets Windows handle Alt+Enter itself instead of Roblox, which fixes fullscreen switching on some setups.",
+     "flags": {
+      "FFlagHandleAltEnterFullscreenManually": false
+     },
+     "risk": "safe",
+     "allowlisted": true
+    }
+   ]
+  },
+  {
+   "name": "Graphics",
+   "tweaks": [
+    {
+     "id": "lowq",
+     "title": "Low render quality",
+     "desc": "Forces the lowest render quality preset.",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 1
+     },
+     "risk": "safe",
+     "allowlisted": true
+    },
+    {
+     "id": "msaa",
+     "title": "Anti-aliasing off",
+     "desc": "Forces MSAA to 1x.",
+     "flags": {
+      "FIntDebugForceMSAASamples": 1
+     },
+     "risk": "safe",
+     "allowlisted": true
+    },
+    {
+     "id": "post",
+     "title": "Disable post-processing",
+     "desc": "Turns off bloom, depth of field, and similar effects.",
+     "flags": {
+      "DFIntRenderPostFxBasePixelCount": 0,
+      "FFlagBloomFrmCutoff": true
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "sky",
+     "title": "Gray sky",
+     "desc": "Replaces the sky with a flat gray color.",
+     "flags": {
+      "FFlagDebugSkyGray": true
+     },
+     "risk": "safe",
+     "allowlisted": true
+    },
+    {
+     "id": "grass",
+     "title": "Remove grass",
+     "desc": "Disables grass rendering.",
+     "flags": {
+      "FIntFRMMaxGrassDistance": 0,
+      "FIntFRMMinGrassDistance": 0
+     },
+     "risk": "safe",
+     "allowlisted": true
+    },
+    {
+     "id": "shadows",
+     "title": "Disable shadows",
+     "desc": "Pauses the voxelizer and removes shadow intensity.",
+     "flags": {
+      "DFFlagDebugPauseVoxelizer": true,
+      "FIntRenderShadowIntensity": 0
+     },
+     "risk": "safe",
+     "allowlisted": true
+    },
+    {
+     "id": "tex",
+     "title": "Low textures",
+     "desc": "Forces the lowest texture quality.",
+     "flags": {
+      "DFFlagTextureQualityOverrideEnabled": true,
+      "DFIntTextureQualityOverride": 1
+     },
+     "risk": "safe",
+     "allowlisted": true
+    },
+    {
+     "id": "notexbasic",
+     "title": "Basic no texture",
+     "desc": "Uses the Eto config v2 flag set (164 flags): smoother networking and physics, no grass, shadows or post effects, gray sky, 1x MSAA and smaller texture sizes. It also sets the target FPS to 400, blocks the telemetry URL and turns off ads. Many values are extreme (like 2147483647), so it can crash or stutter on some PCs. Don't combine it with Uncap FPS or Unlock FPS in Roblox settings, or with Ultra no texture.",
+     "flags": {
+      "DFFlagRakNetUnblockSelectOnShutdownByWritingToSocket": true,
+      "DFFlagDebugRakPeerReceiveCountDistributedPackets": false,
+      "DFFlagAcceleratorUpdateOnPropsAndValueTimeChange": true,
+      "DFFlagRakNetDecoupleRecvAndUpdateLoopShutdown": true,
+      "DFFlagRakNetCalculateApplicationFeedback2": false,
+      "DFFlagRakNetDetectNetUnreachable": true,
+      "DFFlagRakNetUseSlidingWindow4": false,
+      "DFFlagSampleAndRefreshRakPing": true,
+      "DFFlagDebugOverrideDPIScale": false,
+      "DFFlagDebugSkipMeshVoxelizer": true,
+      "DFFlagRakNetStaleSendQueue": true,
+      "DFFlagRakNetFixBwCollapse": false,
+      "DFFlagDebugPauseVoxelizer": true,
+      "DFFlagFastEndUpdateLoop": true,
+      "DFFlagRakNetEnablePoll": true,
+      "DFFlagDisableDPIScale": true,
+      "DFIntRakNetApplicationFeedbackScaleUpFactorHundredthPercent": 0,
+      "DFIntRakNetApplicationFeedbackScaleUpThresholdPercent": 0,
+      "DFIntInterpolationFrameRotVelocityThresholdMillionth": 0,
+      "DFIntGraphicsOptimizationModeMaxFrameTimeTargetMs": 25,
+      "DFIntInterpolationFrameVelocityThresholdMillionth": 0,
+      "DFIntPerformanceControlTextureQualityBestUtility": -1,
+      "DFIntRakNetUseSlidingWindow2_startInitSpeed": 100000,
+      "DFIntHttpParallelLimit_RequestAnalyticsService": 0,
+      "DFIntPhysicsAnalyticsHighFrequencyIntervalSec": 20,
+      "DFIntRakNetUseSlidingWindow2_trackLengthMs": 300,
+      "DFIntPerformanceControlFrameTimeMaxUtility": -1,
+      "DFIntRakNetUseSlidingWindow2_startUpdateMs": 1,
+      "DFIntRakNetUseSlidingWindow2_startFactor": 100,
+      "DFIntCSGLevelOfDetailSwitchingDistanceL12": 0,
+      "DFIntCSGLevelOfDetailSwitchingDistanceL34": 0,
+      "DFIntCSGLevelOfDetailSwitchingDistanceL23": 0,
+      "DFIntRakNetApplicationFeedbackMaxSpeedBPS": 0,
+      "DFIntRakNetUseSlidingWindow2_maxSpeed": 5000,
+      "DFIntRakNetUseSlidingWindow2_rangeCount": 20,
+      "DFIntHttpCurlConnectionCacheSize": 134217728,
+      "DFIntRakNetUseSlidingWindow2_minSpeed": 512,
+      "DFIntMaxProcessPacketsStepsPerCyclic": 5000,
+      "DFIntCSGLevelOfDetailSwitchingDistance": 0,
+      "DFIntTimestepArbiterThresholdCFLThou": 2147483647,
+      "DFIntSendRakNetStatsInterval": 2147483647,
+      "DFIntNetworkSchemaCompressionRatio": 0,
+      "DFIntRakNetNakResendDelayMsMax": 1,
+      "DFIntJoinDataCompressionLevel": 0,
+      "DFIntSignalRCoreHandshakeTimeoutMs": 3000,
+      "DFIntSignalRCoreRpcQueueSize": 2147483647,
+      "DFIntRakNetUseSlidingWindow2_minRtt": 500,
+      "DFIntHttpBatchApi_bgRefreshMaxDelayMs": 1,
+      "DFIntS2PhysicsSenderRate": 38760,
+      "FFlagHumanoidStateUseRuntimeSyncPrims": true,
+      "DFFlagDebugPhysicsSenderDoesNotShrinkSimRadius": true,
+      "DFFlagSimSolverImprovedPartialSleepDefaultEnabled": false,
+      "DFFlagSimSolverUpdateImprovedSleepEnabled": false,
+      "FIntDebugTextureManagerSkipMips": 8,
+      "DFFlagSimStepPhysicsFixSelectiveSleep": false,
+      "DFFlagSimFixLegacyJointSleep": false,
+      "DFIntSimSlidingVelocitySleepThreshold": 217483647,
+      "DFIntSimSolverImprovedPartialSleepAngularWeight": 0,
+      "DFIntSimSolverImprovedPartialSleepTolerance": 0,
+      "DFIntHttpRbxApiJobFrequencyInSeconds": 1,
+      "DFIntLargePacketQueueSizeCutoffMB": 1000,
+      "DFIntMaxProcessPacketsJobScaling": 10000,
+      "DFIntRakNetNakResendDelayRttPercent": 50,
+      "DFIntRakNetPingFrequencyMillisecond": 50,
+      "DFIntRakNetStaleSendQueueTriggerMs": 100,
+      "DFIntNumAssetsMaxToPreload": 2147483647,
+      "DFIntSignalRCoreServerTimeoutMs": 20000,
+      "DFIntBatchThumbnailResultsSizeCap": 200,
+      "DFIntHttpRbxApiMaxRetryQueueSize": 1000,
+      "DFIntGameNetDontSendRedundantNumTimes": 0,
+      "DFIntGameNetDontSendRedundantDeltaPositionMillionth": 0,
+      "DFIntGameNetDontSendRedundantDeltaThresholdMillionth": 0,
+      "DFIntNumFramesAllowedToBeAboveError": 1,
+      "DFIntPerformanceControlFrameTimeMax": 1,
+      "DFIntSignalRCoreHubMaxBackoffMs": 5000,
+      "DFIntWaitOnRecvFromLoopEndedMS": 100,
+      "DFIntTaskSchedulerTargetFps": 400,
+      "DFIntCodecMaxOutgoingFrames": 10000,
+      "DFIntSignalRCoreHubBaseRetryMs": 10,
+      "DFIntHttpBatchApi_cacheDelayMs": 1,
+      "DFIntHttpBatchApi_MaxBatchesSentPerCyle": 50000,
+      "DFIntHttpBatchApiRejectedUrlHundredthsPercentage": 0,
+      "DFIntHttpBatchApiShutdownInfluxHundrethsPercentage": 0,
+      "DFIntHttpBatchApiStatsReportFrequencyInSec": 2147483647,
+      "DFIntHttpBatchLimit": 32,
+      "DFIntCodecMaxIncomingPackets": 100,
+      "DFIntMaxFrameBufferSize": 4,
+      "DFIntSimArbiterCFLLengthScaleThou": 2147483647,
+      "DFIntTimestepArbiterOmegaThou": 2147483647,
+      "FStringRemoteAnimationSmoothingStrategy": "Extrapolation",
+      "DFIntMaxAcceptableUpdateDelay": 1,
+      "DFIntServerFramesBetweenJoins": 1,
+      "DFIntRakNetResendRttMultiple": 2,
+      "DFIntRakNetNakResendDelayMs": 1,
+      "DFIntHttpBatchApi_bgDelayMs": 1,
+      "DFIntHttpBatchApi_maxWaitMs": 5,
+      "DFIntHttpBatchApi_minWaitMs": 1,
+      "DFIntRakNetSelectTimeoutMs": 1,
+      "DFIntConnectionMTUSize": 1200,
+      "DFIntHttpBatchApi_maxReqs": 32,
+      "DFIntRakNetLoopMs": 1,
+      "DFStringTelemetryV2Url": "0.0.0.0",
+      "DFFlagTelemetryRemoveHardcodedV2URL": true,
+      "FFlagUISUseLastFrameTimeInUpdateInputSignal": true,
+      "FFlagHandleAltEnterFullscreenManually": false,
+      "FFlagDebugSkyGray": true,
+      "FFlagAdServiceEnabled": false,
+      "FFlagDisablePostFx": true,
+      "FIntUITextureMaxRenderTextureSize": 1024,
+      "FIntRakNetResendBufferArrayLength": 128,
+      "FIntRuntimeMaxNumOfConditions": 1000000,
+      "FIntRuntimeMaxNumOfSchedulers": 1000000,
+      "FIntRuntimeMaxNumOfSemaphores": 1000000,
+      "FIntSimWorldTaskQueueParallelTasks": 12,
+      "FIntRuntimeMaxNumOfLatches": 1000000,
+      "FIntRuntimeMaxNumOfMutexes": 1000000,
+      "FIntTerrainOTAMaxTextureSize": 1024,
+      "FIntRenderLocalLightUpdatesMax": 1,
+      "FIntRenderLocalLightUpdatesMin": 1,
+      "FIntRuntimeMaxNumOfThreads": 2400,
+      "FIntDefaultMeshCacheSizeMB": 256,
+      "FIntRenderLocalLightFadeInMs": 0,
+      "FIntCLI20390_2": 0,
+      "FIntRenderGrassDetailStrands": 0,
+      "FIntRenderShadowIntensity": 0,
+      "FIntDebugForceMSAASamples": 1,
+      "FIntTerrainArraySliceSize": 24,
+      "FIntRenderShadowmapBias": 0,
+      "FIntFRMMaxGrassDistance": 0,
+      "FIntFRMMinGrassDistance": 0,
+      "FIntFontSizePadding": 2,
+      "FLogNetwork": 7,
+      "DFFlagTaskSchedulerBlockingShutdownInClients": true,
+      "DFFlagTaskSchedulerMeasuresScheduledRestTime": false,
+      "DFFlagTaskSchedulerRescheduleAsForeground": true,
+      "DFIntRuntimeConcurrency": 2147483647,
+      "DFIntTaskSchedulerBackgroundCycleRateMs": 0,
+      "DFIntTaskSchedulerBlockingShutdownTimeoutInMs": 0,
+      "DFIntTaskSchedulerJobDeadlineMs": 0,
+      "DFIntTaskSchedulerJobInGameExecFreqMax": 2147483647,
+      "DFIntTaskSchedulerJobInGameExecFreqMin": 2147483647,
+      "DFIntTaskSchedulerJobInGameThreads": 2147483647,
+      "DFIntTaskSchedulerJobInitExecFreqMax": 2147483647,
+      "DFIntTaskSchedulerJobInitExecFreqMin": 2147483647,
+      "DFIntTaskSchedulerJobInitThreads": 2147483647,
+      "FFlagTaskThreadUsesRuntime2": true,
+      "FIntTaskSchedulerAsyncTasksMinimumThreadCount": 2147483647,
+      "FIntTaskSchedulerAutoThreadLimit": 2147483647,
+      "FIntTaskSchedulerJobMaxStackSizeBytes": 2147483647,
+      "FIntTaskSchedulerMaxNumOfArbiters": 2147483647,
+      "FIntTaskSchedulerMaxNumOfJobs": 2147483647,
+      "FIntTaskSchedulerMaxStackSizeBytes": 2147483647,
+      "FIntTaskSchedulerMaxTempArenaSizeBytes": 2147483647,
+      "FIntTaskSchedulerTasksDefaultMaxCountPerCycle": 2147483647,
+      "FIntTaskSchedulerTasksDefaultMaxTimeMsPerCycle": 0,
+      "FIntTaskSchedulerThreadMin": 2147483647,
+      "DFIntGraphicsOptimizationModePerformanceBiasPercent": 100,
+      "DFIntGraphicsOptimizationModeBalancedBiasPercent": 1,
+      "DFIntGraphicsOptimizationModeQualityBiasPercent": 1,
+      "FStringIXPGraphicsOptimizationModePerformanceBias": "performanceBias",
+      "FStringIXPGraphicsOptimizationModeBalancedBias": "null",
+      "FStringIXPGraphicsOptimizationModeQualityBias": "null",
+      "FIntVertexSmoothingGroupTolerance": 0,
+      "DFFlagTaskSchedulerAvoidSleep": true
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    },
+    {
+     "id": "notex",
+     "title": "Ultra no texture",
+     "desc": "Strips textures as far as possible: lowest render quality level, no terrain or material textures, blank part textures, a gray sky, no shadows or post effects, and the biggest texture levels skipped. This also blanks images that games load from the web, such as the game's own top-bar icons and buttons. Experimental.",
+     "flags": {
+      "DFFlagTextureQualityOverrideEnabled": true,
+      "DFIntTextureQualityOverride": "1",
+      "FFlagRenderNoTextureQuality": true,
+      "FFlagDebugDisableOTAMaterialTexture": true,
+      "FFlagDisableTerrainTextures": true,
+      "FFlagRenderNoTerrainMaterials": true,
+      "FFlagRenderTerrainMaterials": false,
+      "FFlagRenderUseTextureManager224": false,
+      "FStringTerrainMaterialTable2022": "",
+      "FStringTerrainMaterialTablePre2022": "",
+      "FStringPartTexturePackTable2022": "{\"foil\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"asphalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"basalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"brick\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"cobblestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"concrete\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"crackedlava\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"diamondplate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"fabric\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glacier\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glass\":{\"ids\":[\"rbxassetid://98732842556\",\"rbxassetid://9438453972\"],\"color\":[255, 255, 255, 255]},\"granite\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"grass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ground\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ice\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"leafygrass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"limestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"marble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"metal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"mud\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pavement\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pebble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"plastic\":{\"ids\":[\"\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"rock\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"corrodedmetal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"salt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sand\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sandstone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"slate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"snow\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"wood\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"woodplanks\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]}}",
+      "FStringPartTexturePackTablePre2022": "{\"foil\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"brick\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"cobblestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"concrete\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"diamondplate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"fabric\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glass\":{\"ids\":[\"rbxassetid://7547304948\",\"rbxassetid://7546645118\"],\"color\":[255, 255, 255, 255]},\"granite\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"grass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ice\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"marble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"metal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pebble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"corrodedmetal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sand\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"slate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"wood\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"woodplanks\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"asphalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"basalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"crackedlava\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glacier\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ground\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"leafygrass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"limestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"mud\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pavement\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"rock\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"salt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sandstone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"snow\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]}}",
+      "DFIntDebugLimitMinTextureResolutionWhenSkipMips": 2147483647,
+      "DFIntDebugTextureManagerSkipMips": 12,
+      "DFIntDebugFRMQualityLevelOverride": 1,
+      "DFIntTextureCompositorActiveJobs": 0,
+      "DFIntPerformanceControlTextureQualityBestUtility": "-1",
+      "FFlagDisablePostFx": true,
+      "FIntRenderShadowIntensity": 0,
+      "FIntDebugTextureManagerSkipMips": "2147483647",
+      "DFFlagDoNotSkipMipsBasedOnSystemMemoryPS": true,
+      "FFlagTM2SkipMipsForUnstreamable2": "True",
+      "DFFlagFFLagTM2SkipMipsForUnstreamable2": true,
+      "FIntRenderTextureTotalBudgetCount": "0",
+      "FFlagDebugSkyGray": "true",
+      "FIntRenderShadowmapBias": 0,
+      "DFFlagDebugPauseVoxelizer": "True",
+      "DFFlagDebugSkipMeshVoxelizer": "True",
+      "DFFlagDebugForceAnisoOff": "True"
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    },
+    {
+     "id": "texload",
+     "title": "Reduce texture load",
+     "desc": "Skips the biggest texture levels, halves Roblox's texture memory budget and caps downloaded asset textures at 512 pixels, to cut RAM and graphics-memory use. Makes textures look softer and can make them appear later. The last two parts come from Roblox's flag list and their effect is not confirmed.",
+     "flags": {
+      "FIntDebugTextureManagerSkipMips": 2,
+      "FStringRenderTextureBudgetByRam": "1024,16,2048,24,3072,36,4096,256,8192,340,16384,768",
+      "FStringMaxCloudAssetDimensionByRam": "3584,512"
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "blur",
+     "title": "Disable GUI blur",
+     "desc": "Removes the blur behind menus.",
+     "flags": {
+      "FIntRobloxGuiBlurIntensity": 0
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "dpi",
+     "title": "Disable DPI scaling",
+     "desc": "Stops Roblox from scaling its picture on high-DPI screens.",
+     "flags": {
+      "DFFlagDisableDPIScale": true
+     },
+     "risk": "safe",
+     "allowlisted": true
+    }
+   ]
+  },
+  {
+   "name": "Physics",
+   "tweaks": [
+    {
+     "id": "phys",
+     "title": "Limit physics to 60Hz",
+     "desc": "Stops the render simulation from running faster than 60Hz.",
+     "flags": {
+      "FFlagAuroraLimit60HzRenderSim": true
+     },
+     "risk": "safe",
+     "allowlisted": false
+    },
+    {
+     "id": "physhi",
+     "title": "High physics rate (480Hz)",
+     "desc": "Runs physics at 480Hz with a larger step buffer. Can make movement feel tighter but costs CPU and may lower FPS or heat up your PC.",
+     "flags": {
+      "DFIntPhysicsSimFrameRate": 480,
+      "DFIntMaximumFreeBallsPerStep": 32,
+      "DFIntMaxMissedWorldStepsRemembered": 64
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    },
+    {
+     "id": "physada",
+     "title": "Adaptive 60Hz physics",
+     "desc": "Adaptive physics timestepping tuned for 60 FPS.",
+     "flags": {
+      "DFFlagDebugSimAdaptiveEnable60HzHumanoids": "True",
+      "DFFlagSimAdaptiveEnable60HzParts": "True",
+      "DFIntTimestepArbiterBoundingBoxIntersectionThresholdThou2": "900",
+      "DFIntTimestepArbiterVelocityCriteriaThresholdFourDt": "2147483647",
+      "DFIntTimestepArbiterVelocityCriteriaThresholdTwoDt": "2147483647",
+      "DFIntTimestepArbiterBoundingBoxIntersectionThresholdThou1": "900",
+      "DFIntTimestepArbiterConditionNumberThresholdThou": "2147483647",
+      "DFIntTimestepArbiterHumanoidTurningVelThreshold": "2147483647",
+      "DFIntTimestepArbiterHumanoidLinearVelThreshold": "2147483647",
+      "DFIntTimestepArbiterAngAccelerationThresholdThou": "2147483647",
+      "DFIntTimestepArbiterAccelerationModelFactorThou": "2147483647",
+      "DFIntTimestepArbiterCharacteristicLengthThou": "2147483647",
+      "DFIntTimestepArbiterOmegaThou": "2147483647",
+      "DFIntTimestepArbiterThresholdCFLThou": "2147483647",
+      "DFIntS2PhysicsSenderRate": "38760",
+      "DFIntSimTimestepMultiplierDebounceCount": "1",
+      "DFFlagDebugSimForceAdaptiveTimeStepping": "True",
+      "DFFlagDebugHumanoidNewPhysicsEnabled": "True"
+     },
+     "risk": "safe",
+     "allowlisted": false
+    }
+   ]
+  },
+  {
+   "name": "Interface",
+   "tweaks": [
+    {
+     "id": "oldmenu",
+     "title": "Old in-game menu",
+     "desc": "Brings back the older Roblox in-game menu and turns off chat translation, bubble chat from the chat service, the new invite menu and GUI blur. Only affects the menu while you are inside a game. Experimental.",
+     "flags": {
+      "FFlagEnableInGameMenuChromeABTest2": "False",
+      "FFlagEnableInGameMenuChromeABTest3": "False",
+      "FFlagEnableInGameMenuChrome": "False",
+      "FFlagEnableReportAbuseMenuRoactABTest2": "False",
+      "FFlagChromeBetaFeature": "False",
+      "FFlagEnableV3MenuABTest3": "False",
+      "FFlagEnableMenuControlsABTest": "False",
+      "FStringNewInGameMenuForcedUserIds": "",
+      "FStringInGameMenuModernizationStickyBarForcedUserIds": "",
+      "FFlagChatTranslationSettingEnabled3": "False",
+      "FFlagEnableBubbleChatFromChatService": "False",
+      "FFlagEnableNewInviteMenuIXP2": "False",
+      "FFlagDisablePlayerListDisplayCloseBtn": "True",
+      "FFlagEnableCommandAutocomplete": "False",
+      "FIntRobloxGuiBlurIntensity": "0"
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    },
+    {
+     "id": "zoom",
+     "title": "Infinite zoom out",
+     "desc": "Raises the camera's maximum zoom distance to 9999 so you can zoom out much farther. Some games set their own limit and may override it.",
+     "flags": {
+      "FIntCameraMaxZoomDistance": "9999"
+     },
+     "risk": "safe",
+     "allowlisted": false
+    }
+   ]
+  },
+  {
+   "name": "Network",
+   "tweaks": [
+    {
+     "id": "assets",
+     "title": "Faster game asset loading",
+     "desc": "Groups game asset requests to reduce repeated network work while joining and loading a game.",
+     "flags": {
+      "FFlagBatchNetAssetJoinBlobEnable": true,
+      "FFlagBatchNetAssetJoinBlob": true
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    },
+    {
+     "id": "sched",
+     "title": "Faster task scheduling",
+     "desc": "Lets the engine run many more scheduled tasks per cycle (50000), which can help with ping and responsiveness. Unverified, so test it. A very high value may cause stutter on weaker PCs. Experimental.",
+     "flags": {
+      "DFIntTaskSchedulerTasksDefaultMaxCountPerCycle": "50000"
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    },
+    {
+     "id": "netsmooth",
+     "title": "Network and physics smoothing",
+     "desc": "A large set of replication, interpolation and timestep flags aimed at better ping and smoother movement. Many values are extreme, so test it: it can cause rubber-banding or odd movement in some games. Experimental.",
+     "flags": {
+      "DFIntStreamJobNOUVolumeCap": "2147483647",
+      "FIntMaxTimestepMultiplierHumanoid": "2147483647",
+      "FIntMaxTimestepMultiplierBuoyancy": "2147483647",
+      "DFIntGameNetPVHeaderLinearVelocityZeroCutoffExponent": "-5000",
+      "DFIntInterpolationFrameRotVelocityThresholdMillionth": "5",
+      "FIntMaxTimestepMultiplierContstraint": "2147483647",
+      "DFIntDebugSendDistInSteps": "-2147483648",
+      "DFIntCheckPVDifferencesForInterpolationMinRotVelThresholdRadsPerSecHundredth": "1",
+      "DFIntCheckPVDifferencesForInterpolationMinVelThresholdStudsPerSecHundredth": "1",
+      "DFIntInterpolationFramePositionThresholdMillionth": "5",
+      "FFlagLargeReplicatorRead5": "True",
+      "DFIntTimestepArbiterHumanoidTurningVelThreshold": "1",
+      "FFlagLargeReplicatorSerializeRead3": "True",
+      "DFIntTimestepArbiterVelocityCriteriaThresholdTwoDt": "2147483646",
+      "DFIntSimOwnedNOUCountThresholdMillionth": "2147483647",
+      "FIntMaxTimestepMultiplierAcceleration": "2147483647",
+      "DFIntTimestepArbiterHumanoidLinearVelThreshold": "1",
+      "DFIntInterpolationFrameVelocityThresholdMillionth": "5",
+      "DFIntStreamJobNOUVolumeLengthCap": "2147483647",
+      "DFIntS2PhysicsSenderRate": "512",
+      "DFIntAngularVelociryLimit": "360",
+      "DFIntPhysicsSenderMaxBandwidthBps": "20000",
+      "DFIntCheckPVCachedRotVelThresholdPercent": "10",
+      "FFlagLargeReplicatorSerializeWrite4": "True",
+      "FFlagNextGenReplicatorEnabledWrite4": "True",
+      "DFIntMaxDataPacketPerSend": "2147483647",
+      "DFIntCheckPVCachedVelThresholdPercent": "10",
+      "DFIntWorldStepMax": "-2147483648",
+      "DFIntTimestepArbiterOmegaThou": "1073741823",
+      "DFIntMaxMissedWorldStepsRemembered": "-2147483648",
+      "DFIntCheckPVLinearVelocityIntegrateVsDeltaPositionThresholdPercent": "1",
+      "FFlagLargeReplicatorWrite5": "True",
+      "DFIntReplicationFocusNouExtentsSizeCutoffForPauseStuds": "2147483647",
+      "DFIntSimDefaultHumanoidTimestepMultiplier": "150",
+      "DFIntGameNetDontSendRedundantDeltaPositionMillionth": "1",
+      "DFIntGameNetPVHeaderRotationalVelocityZeroCutoffExponent": "-5000",
+      "DFIntSimExplicitlyCappedTimestepMultiplier": "2147483646",
+      "FFlagLargeReplicatorEnabled9": "True",
+      "DFIntMaxAcceptableUpdateDelay": "1",
+      "DFIntGameNetDontSendRedundantNumTimes": "1",
+      "DFIntGameNetPVHeaderRotationOrientIdToleranceExponent": "-2147483647",
+      "FFlagDebugNextGenRepAttributeRep": "True",
+      "FIntMaxTimestepMultiplierIntegrationError": "2147483647",
+      "DFIntGameNetPVHeaderTranslationZeroCutoffExponent": "-5000",
+      "DFIntTimestepArbiterAngAccelerationThresholdThou": "1073741823",
+      "DFIntDebugDefaultTargetWorldStepsPerFrame": "-2147483648",
+      "DFIntTimestepArbiterBoundingBoxIntersectionThresholdThou2": "1073741823",
+      "FIntMaxTimestepMultiplierVelocity": "2147483647"
+     },
+     "risk": "experimental",
+     "allowlisted": false
+    }
+   ]
+  },
+  {
+   "name": "Privacy",
+   "tweaks": [
+    {
+     "id": "telemetry",
+     "title": "Turn off telemetry and crash reports",
+     "desc": "Switches off Roblox's telemetry, analytics and crash-upload flags. Roblox ignores many of these, so don't expect a big FPS change.",
+     "flags": {
+      "DFFlagAudioDeviceTelemetry": "False",
+      "DFFlagBrowserTrackerIdTelemetryEnabled": "False",
+      "DFFlagCrashUploadFullDumps": "False",
+      "DFFlagDebugAnalyticsSendUserId": "False",
+      "DFFlagDisableFastLogTelemetry": "True",
+      "DFFlagEnableFmodErrorsTelemetry": "False",
+      "DFFlagEnableGCapsHardwareTelemetry": "False",
+      "DFFlagEnableHardwareTelemetry": "false",
+      "DFFlagEnableLightstepReporting2": "False",
+      "DFFlagEnableMemProfilingOutsideClient": "False",
+      "DFFlagEnableMemProfilingStorePlaceId": "False",
+      "DFFlagEphemeralCounterInfluxReportingEnabled": "False",
+      "DFFlagGpuVsCpuBoundTelemetry": "False",
+      "DFIntBrowserTrackerApiDeviceInitializeRolloutPercentage": "0",
+      "DFIntClientLightingTechnologyChangedTelemetryHundredthsPercent": "0",
+      "DFIntCrashReportingHundredthsPercentage": "0",
+      "DFIntCrashUploadToBacktracePercentage": "0",
+      "DFIntDetectCrashEarlyPercentage": "0",
+      "DFIntGoogleAnalyticsLoadPlayerHundredth": "0",
+      "DFIntLightstepHTTPTransportHundredthsPercent2": "0",
+      "DFIntLoginTelemetryHundredthsPercent": "0",
+      "DFIntRaknetBandwidthInfluxHundredthsPercentage": "800",
+      "DFIntStartupTracingInfluxRollout": "0",
+      "DFStringAltHttpPointsReporterUrl": "null",
+      "DFStringAltTelegrafHTTPTransportUrl": "null",
+      "DFStringAnalyticsEventStreamUrlEndpoint": "opt-out",
+      "DFStringAnalyticsNS1ApplicationId": "opt-out",
+      "DFStringAnalyticsNS1BeaconConfig": "https://opt-out.roblox.com",
+      "DFStringCrashUploadToBacktraceBaseUrl": "null",
+      "DFStringCrashUploadToBacktraceMacPlayerToken": "null",
+      "DFStringCrashUploadToBacktraceWindowsPlayerToken": "null",
+      "DFStringHttpPointsReporterUrl": "null",
+      "DFStringLightstepHTTPTransportUrlHost": "null",
+      "DFStringLightstepHTTPTransportUrlPath": "null",
+      "DFStringLightstepToken": "null",
+      "DFStringRobloxAnalyticsSubDomain": "opt-out",
+      "DFStringRobloxAnalyticsURL": "null",
+      "DFStringTelegrafHTTPTransportUrl": "null",
+      "DFStringTelemetryV2Url": "null",
+      "FFlagAdServiceEnabled": "False",
+      "FFlagAudioDeviceTelemetry": "false",
+      "FFlagDebugDisableTelemetryEphemeralCounter": "True",
+      "FFlagDebugDisableTelemetryEphemeralStat": "True",
+      "FFlagDebugDisableTelemetryEventIngest": "True",
+      "FFlagDebugDisableTelemetryPoint": "True",
+      "FFlagDebugDisableTelemetryV2Counter": "True",
+      "FFlagDebugDisableTelemetryV2Event": "True",
+      "FFlagDebugDisableTelemetryV2Stat": "True",
+      "FFlagDebugGraphicsCrashOnLeaks": "False",
+      "FFlagEnableAdsAPI": "False",
+      "FFlagEnableSoundTelemetry": "False",
+      "FFlagImmersiveAdsWhitelistDisabled": "False",
+      "FFlagLocServicePerformanceAnalyticsEnabled": "False",
+      "FFlagRenderPerformanceTelemetry": "False",
+      "FFlagTrackMacWebLaunchFlow": "False",
+      "FFlagTrackPlaceIdForCrashEnabled": "False",
+      "FFlagTrackWinWebLaunchFlow": "False",
+      "FFlagWindowsLaunchAnalytics": "False",
+      "FIntBootstrapperTelemetryReportingHundredthsPercentage": "0",
+      "FIntLinkBrowserTrackerToDeviceRollout": "0",
+      "FIntReportDeviceInfoRollout": "0",
+      "FIntStartupInfluxHundredthsPercentage": "0",
+      "FStringCoreScriptBacktraceErrorUploadToken": "null",
+      "FStringErrorUploadToBacktraceBaseUrl": "https://opt-out.roblox.com",
+      "FStringImmersiveAdsUniverseWhitelist": "0"
+     },
+     "risk": "safe",
+     "allowlisted": false
+    }
+   ]
+  }
+ ],
+ "choices": [
+  {
+   "id": "c_api",
+   "title": "Rendering mode",
+   "desc": "Automatic lets Roblox choose. Direct3D 11 is the safe default on Windows, Vulkan can be faster on some GPUs, OpenGL is the fallback.",
+   "options": [
+    {
+     "label": "Automatic",
+     "flags": {}
+    },
+    {
+     "label": "Direct3D 11",
+     "flags": {
+      "FFlagDebugGraphicsPreferD3D11": true
+     }
+    },
+    {
+     "label": "Vulkan",
+     "flags": {
+      "FFlagDebugGraphicsPreferVulkan": true
+     }
+    },
+    {
+     "label": "OpenGL",
+     "flags": {
+      "FFlagDebugGraphicsPreferOpenGL": true
+     }
+    }
+   ],
+   "risk": "experimental",
+   "allowlisted": false
+  },
+  {
+   "id": "c_msaa",
+   "title": "Anti-aliasing (MSAA)",
+   "desc": "Overrides the anti-aliasing level. Wins over the toggle above when set.",
+   "options": [
+    {
+     "label": "Default",
+     "flags": {}
+    },
+    {
+     "label": "Off / 1x",
+     "flags": {
+      "FIntDebugForceMSAASamples": 1
+     }
+    },
+    {
+     "label": "2x",
+     "flags": {
+      "FIntDebugForceMSAASamples": 2
+     }
+    },
+    {
+     "label": "4x",
+     "flags": {
+      "FIntDebugForceMSAASamples": 4
+     }
+    },
+    {
+     "label": "8x",
+     "flags": {
+      "FIntDebugForceMSAASamples": 8
+     }
+    }
+   ],
+   "risk": "safe",
+   "allowlisted": true
+  },
+  {
+   "id": "c_shadow",
+   "title": "Shadow quality",
+   "desc": "Sets how sharp shadows are. 1 is the sharpest, 3 the softest and fastest.",
+   "options": [
+    {
+     "label": "Default",
+     "flags": {}
+    },
+    {
+     "label": "Sharp (1)",
+     "flags": {
+      "FFlagRenderShadowResolutionScaling": true,
+      "FStringRenderShadowResolutionQualityByRam": "2048,1,3072,1,4096,1"
+     }
+    },
+    {
+     "label": "Medium (2)",
+     "flags": {
+      "FFlagRenderShadowResolutionScaling": true,
+      "FStringRenderShadowResolutionQualityByRam": "2048,2,3072,2,4096,2"
+     }
+    },
+    {
+     "label": "Soft, fastest (3)",
+     "flags": {
+      "FFlagRenderShadowResolutionScaling": true,
+      "FStringRenderShadowResolutionQualityByRam": "2048,3,3072,3,4096,3"
+     }
+    }
+   ],
+   "risk": "experimental",
+   "allowlisted": true
+  },
+  {
+   "id": "c_frm",
+   "title": "Render quality level",
+   "desc": "Locks Roblox to a fixed quality level from 1 to 21. Wins over Low render quality when set.",
+   "options": [
+    {
+     "label": "Default",
+     "flags": {}
+    },
+    {
+     "label": "Level 1 (lowest)",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 1
+     }
+    },
+    {
+     "label": "Level 2",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 2
+     }
+    },
+    {
+     "label": "Level 3",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 3
+     }
+    },
+    {
+     "label": "Level 4",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 4
+     }
+    },
+    {
+     "label": "Level 5",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 5
+     }
+    },
+    {
+     "label": "Level 6",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 6
+     }
+    },
+    {
+     "label": "Level 7",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 7
+     }
+    },
+    {
+     "label": "Level 8",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 8
+     }
+    },
+    {
+     "label": "Level 9",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 9
+     }
+    },
+    {
+     "label": "Level 10",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 10
+     }
+    },
+    {
+     "label": "Level 11",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 11
+     }
+    },
+    {
+     "label": "Level 12",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 12
+     }
+    },
+    {
+     "label": "Level 13",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 13
+     }
+    },
+    {
+     "label": "Level 14",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 14
+     }
+    },
+    {
+     "label": "Level 15",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 15
+     }
+    },
+    {
+     "label": "Level 16",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 16
+     }
+    },
+    {
+     "label": "Level 17",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 17
+     }
+    },
+    {
+     "label": "Level 18",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 18
+     }
+    },
+    {
+     "label": "Level 19",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 19
+     }
+    },
+    {
+     "label": "Level 20",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 20
+     }
+    },
+    {
+     "label": "Level 21 (highest)",
+     "flags": {
+      "DFIntDebugFRMQualityLevelOverride": 21
+     }
+    }
+   ],
+   "risk": "safe",
+   "allowlisted": true
+  },
+  {
+   "id": "c_texq",
+   "title": "Texture quality",
+   "desc": "Forces the texture quality level. Wins over Low textures when set.",
+   "options": [
+    {
+     "label": "Default",
+     "flags": {}
+    },
+    {
+     "label": "Lowest (0)",
+     "flags": {
+      "DFFlagTextureQualityOverrideEnabled": true,
+      "DFIntTextureQualityOverride": 0
+     }
+    },
+    {
+     "label": "Low (1)",
+     "flags": {
+      "DFFlagTextureQualityOverrideEnabled": true,
+      "DFIntTextureQualityOverride": 1
+     }
+    },
+    {
+     "label": "Medium (2)",
+     "flags": {
+      "DFFlagTextureQualityOverrideEnabled": true,
+      "DFIntTextureQualityOverride": 2
+     }
+    },
+    {
+     "label": "High (3)",
+     "flags": {
+      "DFFlagTextureQualityOverrideEnabled": true,
+      "DFIntTextureQualityOverride": 3
+     }
+    }
+   ],
+   "risk": "safe",
+   "allowlisted": true
+  },
+  {
+   "id": "c_res",
+   "title": "Dynamic render resolution",
+   "desc": "Caps how many pixels Roblox renders (16:9). Lower is faster but blurrier.",
+   "options": [
+    {
+     "label": "Default",
+     "flags": {}
+    },
+    {
+     "label": "480p",
+     "flags": {
+      "DFIntDebugDynamicRenderKiloPixels": 410
+     }
+    },
+    {
+     "label": "720p",
+     "flags": {
+      "DFIntDebugDynamicRenderKiloPixels": 922
+     }
+    },
+    {
+     "label": "900p",
+     "flags": {
+      "DFIntDebugDynamicRenderKiloPixels": 1440
+     }
+    },
+    {
+     "label": "1080p",
+     "flags": {
+      "DFIntDebugDynamicRenderKiloPixels": 2074
+     }
+    },
+    {
+     "label": "1440p",
+     "flags": {
+      "DFIntDebugDynamicRenderKiloPixels": 3686
+     }
+    },
+    {
+     "label": "4K",
+     "flags": {
+      "DFIntDebugDynamicRenderKiloPixels": 8294
+     }
+    }
+   ],
+   "allowlisted": false,
+   "risk": "safe"
+  },
+  {
+   "id": "c_texms",
+   "title": "Texture work per frame",
+   "desc": "Time Roblox may spend processing textures each frame. Lower can reduce stutter while loading.",
+   "options": [
+    {
+     "label": "Default",
+     "flags": {}
+    },
+    {
+     "label": "4 ms",
+     "flags": {
+      "FIntRenderTextureProcessingBudgetMilliseconds": 4
+     }
+    },
+    {
+     "label": "8 ms",
+     "flags": {
+      "FIntRenderTextureProcessingBudgetMilliseconds": 8
+     }
+    },
+    {
+     "label": "32 ms",
+     "flags": {
+      "FIntRenderTextureProcessingBudgetMilliseconds": 32
+     }
+    }
+   ],
+   "risk": "safe",
+   "allowlisted": true
+  },
+  {
+   "id": "c_ftt",
+   "title": "Quality manager frame target",
+   "desc": "Gives Roblox's quality manager a fixed frame time to aim for, then it adjusts quality to hold it.",
+   "options": [
+    {
+     "label": "Default",
+     "flags": {}
+    },
+    {
+     "label": "30 FPS",
+     "flags": {
+      "FFlagFRMUseConstantFrameTimeTarget": true,
+      "FIntFRMConstantFrameTimeTargetMsStatic": 33
+     }
+    },
+    {
+     "label": "60 FPS",
+     "flags": {
+      "FFlagFRMUseConstantFrameTimeTarget": true,
+      "FIntFRMConstantFrameTimeTargetMsStatic": 16
+     }
+    },
+    {
+     "label": "90 FPS",
+     "flags": {
+      "FFlagFRMUseConstantFrameTimeTarget": true,
+      "FIntFRMConstantFrameTimeTargetMsStatic": 11
+     }
+    },
+    {
+     "label": "120 FPS",
+     "flags": {
+      "FFlagFRMUseConstantFrameTimeTarget": true,
+      "FIntFRMConstantFrameTimeTargetMsStatic": 8
+     }
+    },
+    {
+     "label": "144 FPS",
+     "flags": {
+      "FFlagFRMUseConstantFrameTimeTarget": true,
+      "FIntFRMConstantFrameTimeTargetMsStatic": 7
+     }
+    },
+    {
+     "label": "240 FPS",
+     "flags": {
+      "FFlagFRMUseConstantFrameTimeTarget": true,
+      "FIntFRMConstantFrameTimeTargetMsStatic": 4
+     }
+    }
+   ],
+   "risk": "safe",
+   "allowlisted": true
+  }
+ ],
+ "conflicts": [
+  [
+   "lowq",
+   "c_frm"
+  ],
+  [
+   "msaa",
+   "c_msaa"
+  ],
+  [
+   "shadows",
+   "c_shadow"
+  ],
+  [
+   "drs",
+   "drs_ft"
+  ],
+  [
+   "boost",
+   "msaa"
+  ],
+  [
+   "boost",
+   "post"
+  ],
+  [
+   "boost",
+   "grass"
+  ],
+  [
+   "phys",
+   "physhi"
+  ],
+  [
+   "physada",
+   "phys"
+  ],
+  [
+   "netsmooth",
+   "physada"
+  ],
+  [
+   "netsmooth",
+   "physhi"
+  ],
+  [
+   "notex",
+   "tex"
+  ],
+  [
+   "notexbasic",
+   "notex"
+  ],
+  [
+   "notexbasic",
+   "unlock"
+  ],
+  [
+   "notexbasic",
+   "fpsmenu"
+  ],
+  [
+   "notexbasic",
+   "sched"
+  ],
+  [
+   "notexbasic",
+   "netsmooth"
+  ],
+  [
+   "notexbasic",
+   "physada"
+  ],
+  [
+   "notexbasic",
+   "boost"
+  ],
+  [
+   "notex",
+   "texload"
+  ],
+  [
+   "fpsmenu",
+   "unlock"
+  ],
+  [
+   "tex",
+   "c_texq"
+  ],
+  [
+   "notexbasic",
+   "c_texq"
+  ],
+  [
+   "notex",
+   "c_texq"
+  ]
+ ],
+ "presets": {
+  "Max FPS": [
+   "unlock",
+   "perf",
+   "lowq",
+   "msaa",
+   "post",
+   "grass",
+   "shadows",
+   "tex",
+   "blur"
+  ],
+  "Low-end": [
+   "perf",
+   "drs",
+   "lowq",
+   "msaa",
+   "post",
+   "grass",
+   "shadows",
+   "tex",
+   "blur",
+   "phys"
+  ],
+  "Balanced": [
+   "unlock",
+   "perf",
+   "post",
+   "grass",
+   "shadows",
+   "assets"
+  ],
+  "Good looks, still fast": [
+   "unlock",
+   "perf",
+   "assets"
+  ]
+ }
+}

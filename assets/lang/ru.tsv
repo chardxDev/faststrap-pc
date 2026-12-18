@@ -1,0 +1,142 @@
+nav:Home	Главная
+nav:Tweaks	Твики
+nav:Flags	Флаги
+nav:Games	Игры
+nav:Settings	Настр.
+nav:System	Система
+Tweaks	Твики
+Settings	Настройки
+Games	Игры
+Game Presets	Пресеты игр
+System tools	Системные инструменты
+Presets	Пресеты
+Profiles	Профили
+Tools	Инструменты
+Apply and launch	Применить и запустить
+Roblox tweaks, applied through Shizuku.	Твики Roblox, применяемые через Shizuku.
+Launch Roblox	Запустить Roblox
+Restart Roblox	Перезапустить Roblox
+Tweaks selected	Выбрано твиков
+Roblox was updated	Roblox обновился
+Output appears here.	Здесь появится вывод.
+Shizuku isn't running	Shizuku не запущен
+Don't show again	Больше не показывать
+Got it	Понятно
+Open Shizuku	Открыть Shizuku
+Grant access	Дать доступ
+Developer options	Для разработчиков
+Show guide on home	Показать инструкцию на главной
+Set up Shizuku	Настройка Shizuku
+Close	Закрыть
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	FastStrap нужен Shizuku, чтобы применять флаги. Настройка занимает около минуты и работает только по Wi-Fi.
+Install Shizuku (Google Play or GitHub) and open it.	Установите Shizuku (Google Play или GitHub) и откройте его.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	В Shizuku в разделе «Запуск через беспроводную отладку» нажмите «Сопряжение».
+Tap Developer options (button below, or open it in Settings).	Нажмите «Для разработчиков» (кнопка ниже или откройте в Настройках).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	Включите беспроводную отладку переключателем справа. Не нажимайте только на текст.
+Now tap the left side of the Wireless debugging text to open its page.	Теперь нажмите на левую часть текста «Беспроводная отладка», чтобы открыть её страницу.
+Tap "Pair device with pairing code". A six-digit code appears.	Нажмите «Подключить устройство с помощью кода». Появится шестизначный код.
+Pull down the notification from Shizuku and type the six-digit code into it.	Опустите уведомление Shizuku и введите в него шестизначный код.
+Open Shizuku again and tap Start. It should say Shizuku is running.	Снова откройте Shizuku и нажмите «Запустить». Должно появиться «Shizuku запущен».
+Come back here and tap the pill at the top that says Grant access.	Вернитесь сюда и нажмите вверху кнопку «Дать доступ».
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	Shizuku останавливается при перезагрузке телефона, поэтому запускайте его заново после каждой перезагрузки (только шаги 8 и 9, без повторного сопряжения).
+Turn on what you want, then Apply.	Включите нужное и нажмите «Применить».
+Your own flags, import and export.	Ваши флаги, импорт и экспорт.
+Tap a game to apply its recommended setup.	Нажмите на игру, чтобы применить рекомендуемые настройки.
+Save current setup	Сохранить текущие настройки
+Import profile code	Импорт кода профиля
+Add custom FFlag	Добавить свой FFlag
+Browse flag library	Обзор библиотеки флагов
+View flags	Показать флаги
+Export JSON	Экспорт JSON
+Import JSON	Импорт JSON
+Share my flags	Поделиться флагами
+Remove all	Удалить всё
+Load	Загрузить
+Delete	Удалить
+Save mine	Сохранить мой
+Flag history	История флагов
+Undo last apply	Отменить последнее применение
+Flag tests	Тесты флагов
+Flag packs	Наборы флагов
+No tests yet.	Тестов пока нет.
+No saved profiles yet.	Сохранённых профилей пока нет.
+FPS target	Целевой FPS
+Dark mode	Тёмная тема
+Theme color	Цвет темы
+Using:	Сейчас:
+Auto	Авто
+Vertical	Вертикально
+Horizontal	Горизонтально
+Comfortable	Просторно
+Compact	Компактно
+Spacing	Отступы
+Screen layout	Макет экрана
+Permissions	Разрешения
+Roblox version	Версия Roblox
+Look, Roblox version mode and tools.	Оформление, режим версии Roblox и инструменты.
+Confirm before Apply	Подтверждать перед применением
+Shows what will change first.	Сначала показывает, что изменится.
+Clear Roblox cache on Apply	Очищать кэш Roblox при применении
+Frees space every time you apply.	Освобождает место при каждом применении.
+Check for updates on start	Проверять обновления при запуске
+Looks for a new release on GitHub every time you open the app.	Ищет новую версию на GitHub при каждом открытии приложения.
+No Shizuku mode	Режим без Shizuku
+Command log	Журнал команд
+Graphics quality	Качество графики
+Performance and battery tools that run around every Roblox launch.	Инструменты производительности и батареи при каждом запуске Roblox.
+Quick presets (they only set the switches below)	Быстрые пресеты (они лишь задают переключатели ниже)
+Max performance	Макс. производительность
+Save battery	Экономия батареи
+All off	Всё выкл.
+Performance	Производительность
+Battery	Батарея
+Floating button	Плавающая кнопка
+Heat guard	Защита от перегрева
+Kill list	Список остановки
+Network focus	Приоритет сети
+Longer screen timeout	Дольше не гасить экран
+Fixed brightness	Фиксированная яркость
+Wi-Fi low latency	Wi-Fi с низкой задержкой
+Fixed performance mode	Фиксированный режим производительности
+Do Not Disturb	Не беспокоить
+Turn off touch vibration	Отключить вибрацию при касании
+Battery saver while playing	Экономия заряда во время игры
+Live stats in the floating button	Статистика в плавающей кнопке
+Restore system settings now	Восстановить системные настройки сейчас
+Heat limit:	Лимит нагрева:
+When hot:	При нагреве:
+Private DNS:	Приватный DNS:
+Game mode:	Игровой режим:
+Refresh rate:	Частота обновления:
+Screen brightness:	Яркость экрана:
+Battery saver at:	Экономия заряда при:
+Yes	Да
+Cancel	Отмена
+Save	Сохранить
+Copy	Копировать
+OK	ОК
+Back	Назад
+Rename	Переименовать
+Import	Импорт
+Clear	Очистить
+Later	Позже
+Stop	Стоп
+Copied	Скопировано
+Copied to clipboard	Скопировано в буфер обмена
+Skip this version	Пропустить эту версию
+Update available:	Доступно обновление:
+Couldn't open the link.	Не удалось открыть ссылку.
+Roblox isn't installed.	Roblox не установлен.
+Shizuku isn't installed.	Shizuku не установлен.
+Discord	Discord
+Join Discord	Присоединиться к Discord
+Join our Discord server	Присоединяйтесь к нашему серверу Discord
+Get help, share setups and hear about updates.	Получайте помощь, делитесь настройками и узнавайте об обновлениях.
+Language	Язык
+Language:	Язык:
+Auto (device language)	Авто (язык устройства)
+Pick the language of the app. Auto follows your phone's language.	Выберите язык приложения. «Авто» использует язык телефона.
+Home	Главная
+Flags	Флаги
+Shizuku off	Shizuku выкл.
+Connected	Подключено

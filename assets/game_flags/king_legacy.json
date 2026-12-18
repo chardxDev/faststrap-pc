@@ -1,0 +1,22 @@
+{
+  "FIntDebugForceMSAASamples": "1",
+  "DFFlagDebugForceAnisoOff": "True",
+  "FIntRenderLocalLightUpdatesMax": "1",
+  "FIntRenderLocalLightUpdatesMin": "0",
+  "FIntRenderLocalLightFadeInMs": "0",
+  "DFIntCSGLevelOfDetailSwitchingDistance": "1",
+  "DFIntCSGLevelOfDetailSwitchingDistanceL12": "2",
+  "DFIntCSGLevelOfDetailSwitchingDistanceL23": "3",
+  "DFIntCSGLevelOfDetailSwitchingDistanceL34": "4",
+  "DFIntTextureCompositorActiveJobs": "0",
+  "FIntDefaultMeshCacheSizeMB": "256",
+  "FIntMeshContentProviderForceCacheSize": "268435456",
+  "FIntEmotesAnimationsPerPlayerCacheSize": "16777216",
+  "FIntUITextureMaxRenderTextureSize": "1024",
+  "DFFlagEnableMeshPreloading": "True",
+  "DFFlagEnableTexturePreloading": "True",
+  "DFFlagEnableSoundPreloading": "True",
+  "FFlagPreloadTextureItemsOption4": "True",
+  "FFlagAnimationClipMemCacheEnabled": "True",
+  "DFFlagReduceCPUWhenBG": "True"
+}

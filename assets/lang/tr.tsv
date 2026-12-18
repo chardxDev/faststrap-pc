@@ -1,0 +1,142 @@
+nav:Home	Ana sayfa
+nav:Tweaks	Tweak
+nav:Flags	Flag
+nav:Games	Oyunlar
+nav:Settings	Ayarlar
+nav:System	Sistem
+Tweaks	Tweak'ler
+Settings	Ayarlar
+Games	Oyunlar
+Game Presets	Oyun ön ayarları
+System tools	Sistem araçları
+Presets	Ön ayarlar
+Profiles	Profiller
+Tools	Araçlar
+Apply and launch	Uygula ve başlat
+Roblox tweaks, applied through Shizuku.	Shizuku ile uygulanan Roblox ayarları.
+Launch Roblox	Roblox'u başlat
+Restart Roblox	Roblox'u yeniden başlat
+Tweaks selected	Seçilen ayarlar
+Roblox was updated	Roblox güncellendi
+Output appears here.	Çıktı burada görünür.
+Shizuku isn't running	Shizuku çalışmıyor
+Don't show again	Tekrar gösterme
+Got it	Anladım
+Open Shizuku	Shizuku'yu aç
+Grant access	Erişim ver
+Developer options	Geliştirici seçenekleri
+Show guide on home	Rehberi ana sayfada göster
+Set up Shizuku	Shizuku kurulumu
+Close	Kapat
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	FastStrap'in flag uygulaması için Shizuku gerekir. Kurulum yaklaşık bir dakika sürer ve yalnızca Wi-Fi'dayken çalışır.
+Install Shizuku (Google Play or GitHub) and open it.	Shizuku'yu (Google Play veya GitHub) yükleyin ve açın.
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	Shizuku'da "Kablosuz hata ayıklama ile başlat" altında Eşleştir'e dokunun.
+Tap Developer options (button below, or open it in Settings).	Geliştirici seçenekleri'ne dokunun (aşağıdaki düğme veya Ayarlar'dan açın).
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	Sağdaki anahtarla Kablosuz hata ayıklamayı açın. Yalnızca metne dokunmayın.
+Now tap the left side of the Wireless debugging text to open its page.	Şimdi sayfasını açmak için "Kablosuz hata ayıklama" metninin sol tarafına dokunun.
+Tap "Pair device with pairing code". A six-digit code appears.	"Eşleştirme koduyla cihazı eşle"ye dokunun. Altı haneli bir kod görünür.
+Pull down the notification from Shizuku and type the six-digit code into it.	Shizuku bildirimini aşağı çekin ve altı haneli kodu girin.
+Open Shizuku again and tap Start. It should say Shizuku is running.	Shizuku'yu tekrar açıp Başlat'a dokunun. "Shizuku çalışıyor" yazmalı.
+Come back here and tap the pill at the top that says Grant access.	Buraya dönün ve üstteki Erişim ver düğmesine dokunun.
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	Shizuku telefonu yeniden başlattığınızda durur; her yeniden başlatmadan sonra tekrar başlatın (yalnızca 8. ve 9. adımlar, yeniden eşleştirmeye gerek yok).
+Turn on what you want, then Apply.	İstediklerinizi açın, sonra Uygula'ya dokunun.
+Your own flags, import and export.	Kendi flag'leriniz, içe ve dışa aktarma.
+Tap a game to apply its recommended setup.	Önerilen ayarı uygulamak için bir oyuna dokunun.
+Save current setup	Mevcut kurulumu kaydet
+Import profile code	Profil kodunu içe aktar
+Add custom FFlag	Özel FFlag ekle
+Browse flag library	Flag kütüphanesine göz at
+View flags	Flag'leri göster
+Export JSON	JSON dışa aktar
+Import JSON	JSON içe aktar
+Share my flags	Flag'lerimi paylaş
+Remove all	Tümünü kaldır
+Load	Yükle
+Delete	Sil
+Save mine	Benimkini kaydet
+Flag history	Flag geçmişi
+Undo last apply	Son uygulamayı geri al
+Flag tests	Flag testleri
+Flag packs	Flag paketleri
+No tests yet.	Henüz test yok.
+No saved profiles yet.	Henüz kayıtlı profil yok.
+FPS target	FPS hedefi
+Dark mode	Karanlık mod
+Theme color	Tema rengi
+Using:	Kullanılan:
+Auto	Otomatik
+Vertical	Dikey
+Horizontal	Yatay
+Comfortable	Rahat
+Compact	Kompakt
+Spacing	Aralık
+Screen layout	Ekran düzeni
+Permissions	İzinler
+Roblox version	Roblox sürümü
+Look, Roblox version mode and tools.	Görünüm, Roblox sürüm modu ve araçlar.
+Confirm before Apply	Uygulamadan önce onayla
+Shows what will change first.	Önce neyin değişeceğini gösterir.
+Clear Roblox cache on Apply	Uygularken Roblox önbelleğini temizle
+Frees space every time you apply.	Her uygulamada yer açar.
+Check for updates on start	Başlangıçta güncellemeleri denetle
+Looks for a new release on GitHub every time you open the app.	Uygulamayı her açtığınızda GitHub'da yeni sürüm arar.
+No Shizuku mode	Shizuku'suz mod
+Command log	Komut günlüğü
+Graphics quality	Grafik kalitesi
+Performance and battery tools that run around every Roblox launch.	Her Roblox başlatılışında çalışan performans ve pil araçları.
+Quick presets (they only set the switches below)	Hızlı ön ayarlar (yalnızca aşağıdaki anahtarları ayarlar)
+Max performance	Maksimum performans
+Save battery	Pil tasarrufu
+All off	Hepsi kapalı
+Performance	Performans
+Battery	Pil
+Floating button	Yüzen düğme
+Heat guard	Isı koruması
+Kill list	Kapatma listesi
+Network focus	Ağ odağı
+Longer screen timeout	Daha uzun ekran zaman aşımı
+Fixed brightness	Sabit parlaklık
+Wi-Fi low latency	Düşük gecikmeli Wi-Fi
+Fixed performance mode	Sabit performans modu
+Do Not Disturb	Rahatsız etme
+Turn off touch vibration	Dokunma titreşimini kapat
+Battery saver while playing	Oynarken pil tasarrufu
+Live stats in the floating button	Yüzen düğmede canlı istatistikler
+Restore system settings now	Sistem ayarlarını şimdi geri yükle
+Heat limit:	Isı sınırı:
+When hot:	Isınınca:
+Private DNS:	Özel DNS:
+Game mode:	Oyun modu:
+Refresh rate:	Yenileme hızı:
+Screen brightness:	Ekran parlaklığı:
+Battery saver at:	Pil tasarrufu seviyesi:
+Yes	Evet
+Cancel	İptal
+Save	Kaydet
+Copy	Kopyala
+OK	Tamam
+Back	Geri
+Rename	Yeniden adlandır
+Import	İçe aktar
+Clear	Temizle
+Later	Sonra
+Stop	Durdur
+Copied	Kopyalandı
+Copied to clipboard	Panoya kopyalandı
+Skip this version	Bu sürümü atla
+Update available:	Güncelleme mevcut:
+Couldn't open the link.	Bağlantı açılamadı.
+Roblox isn't installed.	Roblox yüklü değil.
+Shizuku isn't installed.	Shizuku yüklü değil.
+Discord	Discord
+Join Discord	Discord'a katıl
+Join our Discord server	Discord sunucumuza katılın
+Get help, share setups and hear about updates.	Yardım alın, kurulumlarınızı paylaşın ve güncellemeleri öğrenin.
+Language	Dil
+Language:	Dil:
+Auto (device language)	Otomatik (cihaz dili)
+Pick the language of the app. Auto follows your phone's language.	Uygulama dilini seçin. Otomatik, telefonunuzun dilini izler.
+Home	Ana sayfa
+Flags	Flag'ler
+Shizuku off	Shizuku kapalı
+Connected	Bağlandı

@@ -1,0 +1,27 @@
+{
+  "name": "faststrap-pc",
+  "productName": "FastStrap PC",
+  "version": "1.0.0",
+  "description": "FastStrap for Windows: Roblox FFlag manager with tweaks, game presets, mods and system tools.",
+  "main": "main.js",
+  "author": "FastStrap",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/run.js",
+    "dist": "electron-builder --win portable --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.faststrap.pc",
+    "productName": "FastStrap PC",
+    "artifactName": "FastStrap-PC-${version}.${ext}",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "src/**/*", "renderer/**/*", "assets/**/*", "package.json"],
+    "win": { "target": [{ "target": "portable", "arch": ["x64"] }] },
+    "portable": { "artifactName": "FastStrap-PC-${version}-portable.exe" }
+  }
+}

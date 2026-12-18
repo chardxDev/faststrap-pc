@@ -1,0 +1,206 @@
+[
+ {
+  "id": "blox_fruits",
+  "name": "Blox Fruits",
+  "about": "Big open world with lots happening at once. Uses a full flag set that strips textures, grass and effects, plus FPS unlock and VSync off.",
+  "color": "#F59E0B",
+  "tweaks": [
+   "fpsmenu",
+   "perf",
+   "shadows",
+   "post",
+   "blur"
+  ],
+  "flagsAsset": "game_flags/blox_fruits.json",
+  "placeId": 2753915549
+ },
+ {
+  "id": "bedwars",
+  "name": "Bedwars",
+  "about": "Fast block-heavy matches. Uses the potato flag set to keep FPS high and trim effects.",
+  "color": "#EF4444",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur"
+  ],
+  "flagsAsset": "game_flags/potato_legal.json",
+  "placeId": 6872265039
+ },
+ {
+  "id": "rivals",
+  "name": "Rivals",
+  "about": "Fast PvP shooter. Uses the potato flag set for high FPS, plus steady physics, with the extra effects off.",
+  "color": "#3B82F6",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "physada"
+  ],
+  "flagsAsset": "game_flags/potato_legal.json",
+  "placeId": 17625359962
+ },
+ {
+  "id": "tsb",
+  "name": "The Strongest Battlegrounds",
+  "about": "Fast PvP fighting. Uses the potato flag set for high FPS, plus steady physics, with the extra effects off.",
+  "color": "#8B5CF6",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "physada"
+  ],
+  "flagsAsset": "game_flags/potato_legal.json",
+  "placeId": 10449761463
+ },
+ {
+  "id": "jujutsu_shenanigans",
+  "name": "Jujutsu Shenanigans",
+  "about": "Fast PvP fighting with lots of effects. Uses the potato flag set for high FPS, plus steady physics.",
+  "color": "#6366F1",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "physada"
+  ],
+  "flagsAsset": "game_flags/potato_legal.json",
+  "placeId": 9391468976
+ },
+ {
+  "id": "blade_ball",
+  "name": "Blade Ball",
+  "about": "Reaction game where steady frames matter. Uses the potato flag set for high FPS, plus steady physics.",
+  "color": "#06B6D4",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "physada"
+  ],
+  "flagsAsset": "game_flags/potato_legal.json",
+  "placeId": 13772394625
+ },
+ {
+  "id": "shindo_life",
+  "name": "Shindo Life",
+  "about": "Big maps and lots of effects. Cuts shadows, grass and texture load, and drops textures.",
+  "color": "#F97316",
+  "tweaks": [
+   "fpsmenu",
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "assets",
+   "boost",
+   "grass",
+   "texload",
+   "drs",
+   "notex"
+  ],
+  "flagsAsset": null,
+  "placeId": 4616652839
+ },
+ {
+  "id": "mm2",
+  "name": "MM2",
+  "about": "Light game. Uses the potato flag set to unlock FPS and trim effects.",
+  "color": "#64748B",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur"
+  ],
+  "flagsAsset": "game_flags/potato_legal.json",
+  "placeId": 142823291
+ },
+ {
+  "id": "blue_lock_rivals",
+  "name": "Blue Lock Rivals",
+  "about": "Fast sports game. Higher FPS and steady physics for smoother ball and player movement.",
+  "color": "#2563EB",
+  "tweaks": [
+   "fpsmenu",
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "assets",
+   "physada"
+  ],
+  "flagsAsset": null,
+  "placeId": 18668065416
+ },
+ {
+  "id": "volleyball_legends",
+  "name": "Volleyball Legends",
+  "about": "Ball sports game. Uses a full flag set for network, replication and physics smoothing, plus VSync off, Performance mode and no shadows, post-processing or GUI blur.",
+  "color": "#EC4899",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur"
+  ],
+  "flagsAsset": "game_flags/volleyball_legends.json",
+  "placeId": null
+ },
+ {
+  "id": "tps_street_soccer",
+  "name": "TPS Street Soccer",
+  "about": "Fast street football with a lot of ball and player movement. Uses a full flag set for network, replication and physics smoothing, plus VSync off, Performance mode, steady physics and no shadows, post-processing or GUI blur.",
+  "color": "#F43F5E",
+  "tweaks": [
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "physada"
+  ],
+  "flagsAsset": "game_flags/tps_street_soccer.json",
+  "placeId": 335760407
+ },
+ {
+  "id": "illegal_soccer",
+  "name": "Illegal Soccer",
+  "about": "Fast sports game. Higher FPS and steady physics for smoother ball and player movement.",
+  "color": "#10B981",
+  "tweaks": [
+   "fpsmenu",
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "assets",
+   "physada"
+  ],
+  "flagsAsset": null,
+  "placeId": null
+ },
+ {
+  "id": "king_legacy",
+  "name": "King Legacy",
+  "about": "Open-world pirate game with big seas, many islands and lots of effects. Cuts shadows, grass, post-processing and GUI blur, turns on dynamic resolution, and adds a flag set that lowers mesh detail distance, unlocks FPS and speeds up loading. Textures are kept so the game's buttons stay visible.",
+  "color": "#0EA5E9",
+  "tweaks": [
+   "fpsmenu",
+   "perf",
+   "shadows",
+   "post",
+   "blur",
+   "grass",
+   "drs"
+  ],
+  "flagsAsset": "game_flags/king_legacy.json",
+  "placeId": 4520749081
+ }
+]

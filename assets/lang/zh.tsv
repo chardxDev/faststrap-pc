@@ -1,0 +1,142 @@
+nav:Home	主页
+nav:Tweaks	调整
+nav:Flags	标志
+nav:Games	游戏
+nav:Settings	设置
+nav:System	系统
+Tweaks	调整
+Settings	设置
+Games	游戏
+Game Presets	游戏预设
+System tools	系统工具
+Presets	预设
+Profiles	配置文件
+Tools	工具
+Apply and launch	应用并启动
+Roblox tweaks, applied through Shizuku.	通过 Shizuku 应用的 Roblox 调整。
+Launch Roblox	启动 Roblox
+Restart Roblox	重启 Roblox
+Tweaks selected	已选调整
+Roblox was updated	Roblox 已更新
+Output appears here.	输出将显示在这里。
+Shizuku isn't running	Shizuku 未运行
+Don't show again	不再显示
+Got it	知道了
+Open Shizuku	打开 Shizuku
+Grant access	授予权限
+Developer options	开发者选项
+Show guide on home	在主页显示指南
+Set up Shizuku	设置 Shizuku
+Close	关闭
+FastStrap needs Shizuku to apply flags. Setting it up takes about a minute and only works while you're on Wi-Fi.	FastStrap 需要 Shizuku 来应用标志。设置大约需要一分钟,且仅在连接 Wi-Fi 时可用。
+Install Shizuku (Google Play or GitHub) and open it.	安装 Shizuku(Google Play 或 GitHub)并打开。
+In Shizuku, under "Start via Wireless debugging", tap Pairing.	在 Shizuku 的“通过无线调试启动”下,点按“配对”。
+Tap Developer options (button below, or open it in Settings).	点按“开发者选项”(下方按钮,或在“设置”中打开)。
+Turn on Wireless debugging with the switch on the right. Don't just tap the text.	用右侧的开关打开无线调试。不要只点按文字。
+Now tap the left side of the Wireless debugging text to open its page.	现在点按“无线调试”文字的左侧,打开它的页面。
+Tap "Pair device with pairing code". A six-digit code appears.	点按“使用配对码配对设备”。会出现一个六位数字的代码。
+Pull down the notification from Shizuku and type the six-digit code into it.	下拉 Shizuku 的通知,并输入六位数字代码。
+Open Shizuku again and tap Start. It should say Shizuku is running.	再次打开 Shizuku 并点按“启动”。应显示 Shizuku 正在运行。
+Come back here and tap the pill at the top that says Grant access.	回到这里,点按顶部的“授予权限”。
+Shizuku stops when you restart your phone, so start it again after every reboot (steps 8 and 9 only, no need to pair again).	重启手机后 Shizuku 会停止,请在每次重启后再次启动(只需第 8、9 步,无需重新配对)。
+Turn on what you want, then Apply.	打开你想要的选项,然后点按“应用”。
+Your own flags, import and export.	你自己的标志,支持导入和导出。
+Tap a game to apply its recommended setup.	点按游戏即可应用推荐设置。
+Save current setup	保存当前设置
+Import profile code	导入配置代码
+Add custom FFlag	添加自定义 FFlag
+Browse flag library	浏览标志库
+View flags	查看标志
+Export JSON	导出 JSON
+Import JSON	导入 JSON
+Share my flags	分享我的标志
+Remove all	全部移除
+Load	加载
+Delete	删除
+Save mine	保存我的设置
+Flag history	标志历史
+Undo last apply	撤销上次应用
+Flag tests	标志测试
+Flag packs	标志包
+No tests yet.	还没有测试。
+No saved profiles yet.	还没有已保存的配置。
+FPS target	目标 FPS
+Dark mode	深色模式
+Theme color	主题颜色
+Using:	当前:
+Auto	自动
+Vertical	竖向
+Horizontal	横向
+Comfortable	舒适
+Compact	紧凑
+Spacing	间距
+Screen layout	屏幕布局
+Permissions	权限
+Roblox version	Roblox 版本
+Look, Roblox version mode and tools.	外观、Roblox 版本模式和工具。
+Confirm before Apply	应用前确认
+Shows what will change first.	先显示将要更改的内容。
+Clear Roblox cache on Apply	应用时清除 Roblox 缓存
+Frees space every time you apply.	每次应用都会释放空间。
+Check for updates on start	启动时检查更新
+Looks for a new release on GitHub every time you open the app.	每次打开应用时在 GitHub 上查找新版本。
+No Shizuku mode	无 Shizuku 模式
+Command log	命令日志
+Graphics quality	画质
+Performance and battery tools that run around every Roblox launch.	每次启动 Roblox 时运行的性能和电池工具。
+Quick presets (they only set the switches below)	快速预设(仅设置下面的开关)
+Max performance	最高性能
+Save battery	省电
+All off	全部关闭
+Performance	性能
+Battery	电池
+Floating button	悬浮按钮
+Heat guard	过热保护
+Kill list	结束列表
+Network focus	网络专注
+Longer screen timeout	延长屏幕超时
+Fixed brightness	固定亮度
+Wi-Fi low latency	Wi-Fi 低延迟
+Fixed performance mode	固定性能模式
+Do Not Disturb	勿扰模式
+Turn off touch vibration	关闭触摸振动
+Battery saver while playing	游戏时开启省电模式
+Live stats in the floating button	在悬浮按钮中显示实时数据
+Restore system settings now	立即恢复系统设置
+Heat limit:	温度上限:
+When hot:	过热时:
+Private DNS:	私人 DNS:
+Game mode:	游戏模式:
+Refresh rate:	刷新率:
+Screen brightness:	屏幕亮度:
+Battery saver at:	省电模式启动电量:
+Yes	是
+Cancel	取消
+Save	保存
+Copy	复制
+OK	确定
+Back	返回
+Rename	重命名
+Import	导入
+Clear	清除
+Later	稍后
+Stop	停止
+Copied	已复制
+Copied to clipboard	已复制到剪贴板
+Skip this version	跳过此版本
+Update available:	有可用更新:
+Couldn't open the link.	无法打开链接。
+Roblox isn't installed.	未安装 Roblox。
+Shizuku isn't installed.	未安装 Shizuku。
+Discord	Discord
+Join Discord	加入 Discord
+Join our Discord server	加入我们的 Discord 服务器
+Get help, share setups and hear about updates.	获取帮助、分享设置并了解更新。
+Language	语言
+Language:	语言:
+Auto (device language)	自动(设备语言)
+Pick the language of the app. Auto follows your phone's language.	选择应用语言。“自动”会跟随手机语言。
+Home	主页
+Flags	标志
+Shizuku off	Shizuku 未开启
+Connected	已连接
